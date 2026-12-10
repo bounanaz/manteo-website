@@ -334,8 +334,8 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
       <div class="card">
         <label>Type de message</label>
         <div class="seg" id="type">
-          <button class="on" data-p="0.04">Rappels et confirmations</button>
-          <button data-p="0.70">Promotions et offres</button>
+          <button class="on" data-p="0.21">Rappels et confirmations</button>
+          <button data-p="0.38">Promotions et offres</button>
         </div>
         <label>Messages par mois : <span id="nv">1 000</span></label>
         <input type="range" id="n" min="100" max="50000" step="100" value="1000">
@@ -379,7 +379,7 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
     <h2 style="margin-bottom:40px">Questions fréquentes</h2>
     <div class="faq">
       <details><summary>Est-ce que je garde mon WhatsApp perso ?</summary><p>Oui. Manteo utilise un deuxième numéro, dédié à votre entreprise (une simple puce suffit). Votre WhatsApp perso ne change pas : c'est là que l'agent IA Yasmine vous écrit quand un client a une question importante, et vous pouvez lui répondre directement depuis votre téléphone.</p></details>
-      <details><summary>Qui paie les messages, et combien ?</summary><p>Les messages que vous envoyez (rappels, offres) sont facturés par Meta, directement sur votre carte, environ 0,04 MAD pour un rappel et 0,70 MAD pour une offre. Quand un client vous écrit, vos réponses pendant 24 h sont gratuites. Manteo, c'est 299 MAD par mois, rien de plus.</p></details>
+      <details><summary>Qui paie les messages, et combien ?</summary><p>Les messages que vous envoyez (rappels, offres) sont facturés par Meta, directement sur votre carte, environ 0,21 MAD pour un rappel et 0,38 MAD pour une offre (tarifs Meta pour le Maroc). Quand un client vous écrit, tout ce que vous lui envoyez pendant 24 h est gratuit, rappels compris. Manteo, c'est 299 MAD par mois, rien de plus.</p></details>
       <details><summary>Et si Manteo ne me convient pas ?</summary><p>Vous êtes sans engagement : vous arrêtez quand vous voulez, en un clic depuis votre compte. Votre abonnement reste actif jusqu'à la fin du mois payé. Pas sûr ? Demandez-nous une démo avant de commencer.</p></details>
       <details><summary>Combien de temps pour démarrer ?</summary><p>Le jour même : votre numéro se connecte en 2 minutes. Les messages de rappel sont en général validés par Meta en moins de 24 h, et on s'en occupe pour vous.</p></details>
       <details><summary>Est-ce que mon numéro risque d'être bloqué ?</summary><p>Non. Manteo passe par le système officiel de WhatsApp, pas par des outils interdits. Les clients qui répondent STOP sont retirés automatiquement.</p></details>
@@ -411,7 +411,7 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
 </footer>
 
 <script>
-const n=document.getElementById('n'),nv=document.getElementById('nv'),cost=document.getElementById('cost');let p=0.04;
+const n=document.getElementById('n'),nv=document.getElementById('nv'),cost=document.getElementById('cost');let p=0.21;
 function upd(){const v=+n.value;nv.textContent=v.toLocaleString('fr-FR');const c=Math.round(v*p);cost.textContent=c.toLocaleString('fr-FR');document.getElementById('total').textContent=(299+c).toLocaleString('fr-FR')}
 document.querySelectorAll('#type button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#type button').forEach(x=>x.classList.remove('on'));b.classList.add('on');p=+b.dataset.p;upd()});
 n.oninput=upd;upd();
