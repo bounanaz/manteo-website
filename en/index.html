@@ -211,7 +211,21 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
   section{padding:72px 0}
   .nav-in .btn{padding:10px 16px;font-size:13px}
 }
-.lang-sw{display:inline-flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px;font-size:12px}.lang-sw b,.lang-sw a{padding:3px 9px;border-radius:999px}.lang-sw b{background:var(--ink);color:#fff}
+.links{align-items:center}
+.links a{white-space:nowrap}
+@media (max-width:1060px){.links{gap:16px}}
+@media (max-width:960px){.links{display:none}}
+.pill-link{margin:0!important}
+.lang{position:relative;margin-left:auto;margin-right:4px;border:0!important;padding:0!important;background:none!important}
+.lang summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;user-select:none}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{display:none!important;content:none!important}
+.lang summary svg,.lang a svg{border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08);flex:none}
+.lang .chev{width:10px;height:10px;transition:transform .15s}
+.lang[open] .chev{transform:rotate(180deg)}
+.lang .menu{position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 12px 30px rgba(17,24,39,.12);min-width:150px;z-index:30}
+.lang .menu a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:500;color:var(--ink)}
+.lang .menu a:hover{background:var(--grey)}
 </style>
 </head>
 <body>
@@ -224,9 +238,9 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
     <a href="#tarifs">Pricing</a>
     <a href="#cas">Use cases</a>
     <a href="#faq">FAQ</a>
-    <span class="lang-sw"><a href="../" onclick="localStorage.setItem('manteo_site_lang','fr')">FR</a><b>EN</b></span>
     <a class="pill-link" href="https://app.manteo.io">Log in</a>
   </nav>
+  <details class="lang"><summary><svg width="20" height="14" viewBox="0 0 60 30"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg>English<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3.5l3 3 3-3"/></svg></summary><div class="menu"><a href="../" onclick="localStorage.setItem('manteo_site_lang','fr')"><svg width="20" height="14" viewBox="0 0 3 2"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ed2939"/></svg>Français</a></div></details>
   <a class="btn btn-dark" href="https://app.manteo.io/#/signup"><span>Get started</span></a>
 </div></div>
 
@@ -461,5 +475,6 @@ async function loop(){const cta=hero.querySelector('.btn-dark'),ghost=hero.query
   move(W*.8,hero.clientHeight*.35);await sleep(2600);}}
 loop();})();
 </script>
+<script>document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d&&!d.contains(e.target))d.open=false});</script>
 </body>
 </html>
