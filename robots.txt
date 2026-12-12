@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /blog-src/
+Disallow: /scripts/
+
+Sitemap: https://manteo.io/sitemap.xml
