@@ -19,128 +19,107 @@
 <link rel="alternate" type="application/rss+xml" title="Manteo Blog" href="https://manteo.io/en/blog/feed.xml">
 <meta property="article:published_time" content="2026-12-12">
 <meta property="article:modified_time" content="2026-12-12">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to send bulk WhatsApp messages in South Africa without getting your number banned","description":"The safe way for South African businesses to message all their customers on WhatsApp: the official API, POPIA consent, Meta-approved templates, real costs and tools to compare.","inLanguage":"en-ZA","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":"https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/","url":"https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/","wordCount":1753,"author":{"@type":"Organization","name":"Manteo team","url":"https://manteo.io/en/"},"publisher":{"@type":"Organization","name":"Manteo","url":"https://manteo.io/","logo":{"@type":"ImageObject","url":"https://manteo.io/apple-touch-icon.png"},"parentOrganization":{"@type":"Organization","name":"MFP Solutions"}},"about":"Sending bulk WhatsApp messages in South Africa with the WhatsApp Business API"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to send bulk WhatsApp messages in South Africa without getting your number banned","description":"The safe way for South African businesses to message all their customers on WhatsApp: the official API, POPIA consent, Meta-approved templates, real costs and tools to compare.","inLanguage":"en-ZA","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":"https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/","url":"https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/","wordCount":1568,"author":{"@type":"Organization","name":"Manteo team","url":"https://manteo.io/en/"},"publisher":{"@type":"Organization","name":"Manteo","url":"https://manteo.io/","logo":{"@type":"ImageObject","url":"https://manteo.io/apple-touch-icon.png"},"parentOrganization":{"@type":"Organization","name":"MFP Solutions"}},"about":"Sending bulk WhatsApp messages in South Africa with the WhatsApp Business API"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://manteo.io/en/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://manteo.io/en/blog/"},{"@type":"ListItem","position":3,"name":"How to send bulk WhatsApp messages in South Africa without getting your number banned","item":"https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I send bulk WhatsApp messages for free in South Africa?","acceptedAnswer":{"@type":"Answer","text":"Only in a limited way. Broadcast lists in the WhatsApp Business app are free but hold up to 256 contacts per list, and only people who saved your number receive the message. For larger or regular sends you need the WhatsApp Business API, where Meta charges for each message you start."}},{"@type":"Question","name":"How much does it cost to send 1,000 WhatsApp marketing messages in South Africa?","acceptedAnswer":{"@type":"Answer","text":"Meta's fee for a marketing message to a South African number is about 3.8 US cents, so 1,000 messages cost around $38, or roughly R650 to R750 depending on the exchange rate. Utility messages such as reminders cost about a quarter of that. Your platform's monthly fee comes on top."}},{"@type":"Question","name":"Is WhatsApp marketing legal under POPIA?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you follow section 69 of POPIA. Electronic direct marketing needs the person's consent, unless they are an existing customer who bought something similar from you, got a chance to opt out when you collected their details, and can opt out in every message. Each message must say who it is from and how to stop receiving messages. This is general information, not legal advice."}},{"@type":"Question","name":"How many WhatsApp messages can I send per day with the API?","acceptedAnswer":{"@type":"Answer","text":"New businesses start with 250 unique recipients per rolling 24 hours for messages they start. Verifying your business with Meta raises this to 2,000, and it then grows automatically to 10,000, 100,000 and unlimited as long as your message quality stays high."}},{"@type":"Question","name":"Can I use my existing WhatsApp number?","acceptedAnswer":{"@type":"Answer","text":"Yes, but a number connected to the API can no longer be used in the normal WhatsApp or WhatsApp Business app on a phone. Most businesses use a dedicated SIM for the API and keep their personal WhatsApp as it is."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../blog/blog.css">
 </head>
 <body>
-<header class="nav"><div class="nav-in">
+<header class="bar"><div class="bar-in">
   <a class="logo" href="../../../en/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1l5 10 10 5-10 5-5 10-5-10L1 16l10-5z" fill="#f67a31"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>Manteo</a>
-  <nav class="links"><a href="../../../en/#fonctions">Features</a><a href="../../../en/#tarifs">Pricing</a><a href="../../../en/#faq">FAQ</a><a href="../../../en/blog/">Blog</a></nav>
-  <a class="btn btn-dark" href="https://app.manteo.io/#/signup">Get started</a>
+  <nav><a class="opt" href="../../../en/#fonctions">Features</a><a class="opt" href="../../../en/#tarifs">Pricing</a><a class="opt" href="../../../en/#faq">FAQ</a><a href="../../../en/blog/" aria-current="page">Blog</a><a class="go" href="https://app.manteo.io/#/signup">Get started</a></nav>
 </div></header>
-<main class="post">
-  <div class="crumbs"><a href="../../../en/">Home</a> › <a href="../../../en/blog/">Blog</a></div>
-  <article>
-    <h1>How to send bulk WhatsApp messages in South Africa without getting your number banned</h1>
-    <p class="meta">Published 12 December 2026 · 8 min read · Manteo team</p>
-    <div class="answer"><strong class="lbl">Short answer</strong><p>To send one WhatsApp message to hundreds of customers in South Africa without risking your number, use the <strong>official WhatsApp Business API</strong> through a platform such as Manteo, Wati, Clickatell, AiSensy or Respond.io. Only message customers who agreed to hear from you (POPIA requires consent for electronic direct marketing), send a template approved by Meta, and give people an easy way to opt out. Meta charges per message in US dollars: roughly R0.65 to R0.75 for a marketing message and under R0.20 for a utility message such as a reminder, plus your platform's subscription. Avoid "bulk sender" browser extensions: they break WhatsApp's terms and are the most common reason business numbers get banned.</p></div>
-    <div class="body">
-<p>You have a customer list in Excel, a festive special to announce or a week of appointments to confirm, and you want everyone to get the message on WhatsApp. It's the right channel: WhatsApp is the most used messaging app in South Africa, and people open it many times a day. But how you send matters. Done the wrong way, a bulk send can get your business number banned within hours. Here's how to do it properly, step by step.</p>
+<main>
+<article class="post">
+  <a class="back" href="../../../en/blog/">Manteo Blog</a>
+  <h1>How to send bulk WhatsApp messages in South Africa without getting your number banned</h1>
+  <p class="byline">Manteo team · <time datetime="2026-12-12">12 December 2026</time> · 7 min read</p>
+  <div class="summary"><span class="lbl">Short answer</span><p>To send one WhatsApp message to hundreds of customers in South Africa without risking your number, use the official WhatsApp Business API through a platform such as Manteo, Wati, Clickatell, AiSensy or Respond.io. Only message customers who agreed to hear from you (POPIA requires consent for electronic direct marketing), send a template approved by Meta, and give people an easy way to opt out. Meta charges per message in US dollars: roughly R0.65 to R0.75 for a marketing message and under R0.20 for a utility message such as a reminder, plus your platform's subscription. Avoid "bulk sender" browser extensions: they break WhatsApp's terms and are the most common reason business numbers get banned.</p></div>
+  <div class="body">
+<p>A festive special to announce, a week of appointments to confirm, a customer list sitting in a spreadsheet: WhatsApp is the obvious channel in South Africa, because it's the messaging app most people open many times a day. The catch is how you send. A careless bulk send can get a business number banned within hours, and getting it back is often impossible.</p>
+<p>This guide covers how to message all your customers while staying within WhatsApp's rules and POPIA, what it costs in rand, and which tools to compare.</p>
 
-<h2>Three ways to message lots of customers on WhatsApp</h2>
+<h2>Three ways to message a lot of customers</h2>
 <div class="tablewrap"><table>
 <thead><tr><th>Method</th><th>Who it suits</th><th>Limits</th></tr></thead>
 <tbody>
-<tr><td><strong>Broadcast lists</strong> in the WhatsApp Business app</td><td>Small shops with a few hundred customers at most</td><td>256 contacts per list. Only customers who saved your number get the message. Everything is manual, from one phone.</td></tr>
-<tr><td><strong>Unofficial extensions and software</strong> ("WhatsApp bulk sender", "WA sender")</td><td>Nobody, really</td><td>Against WhatsApp's terms. They pretend to be a person sending messages one by one through WhatsApp Web, WhatsApp detects it, and the number gets banned, often for good.</td></tr>
-<tr><td><strong>Official WhatsApp Business API</strong>, through a platform</td><td>Any business that messages more than a few dozen customers regularly</td><td>Messages you start must use Meta-approved templates and are paid per message. You start at 250 recipients a day, and the limit grows quickly.</td></tr>
+<tr><td>Broadcast lists in the WhatsApp Business app</td><td>Small shops with a few hundred customers at most</td><td>256 contacts per list. Only people who saved your number receive the message. Everything is manual, from one phone.</td></tr>
+<tr><td>Unofficial extensions and software ("bulk sender", "WA sender")</td><td>Best avoided</td><td>Against WhatsApp's terms. They imitate a person sending messages one by one through WhatsApp Web. WhatsApp detects it and bans the number, often permanently.</td></tr>
+<tr><td>The official WhatsApp Business API, through a platform</td><td>Any business messaging more than a few dozen customers regularly</td><td>Messages you start use Meta-approved templates and are paid per message. You start at 250 recipients a day, and the limit grows quickly.</td></tr>
 </tbody></table></div>
-<p>If you send reminders, confirmations or specials every week, the API is the only option that lasts. It's the only route Meta allows for business messaging at scale, which is why serious providers and AI assistants all point you there.</p>
+<p>Once you're sending reminders or specials every week, the API is the only option that holds up: it's the route Meta allows for business messaging at scale.</p>
 
-<h2>Step by step: your first message to every customer</h2>
+<h2>Sending your first message to every customer</h2>
 
-<h3>1. Start with customers who agreed to hear from you</h3>
-<p>This is rule number one, for POPIA and for WhatsApp. Someone who gave their number to book an appointment generally expects a reminder about it. For specials and promotions, ask clearly: a tick box on your booking or checkout form, a line at the till ("Can we send you our specials on WhatsApp?"), or a QR code at the counter that opens a chat with your number. Keep a record of when and how each customer agreed.</p>
+<h3>1. Keep only customers who agreed</h3>
+<p>POPIA requires it for marketing, and it's also what keeps your number safe. Someone who gave their number to book an appointment expects a reminder about it. For specials, ask clearly: a tick box on your booking or checkout form, a question at the till ("Can we send you our specials on WhatsApp?"), or a QR code at the counter that opens a chat. Note when and how each person said yes.</p>
 
-<h3>2. Get a dedicated business number</h3>
-<p>A number connected to the API can't be used in the normal WhatsApp app on a phone any more. The simplest setup is a new SIM from Vodacom, MTN, Cell C or Telkom, used only for the business. Your personal WhatsApp stays exactly as it is.</p>
+<h3>2. Get a dedicated number</h3>
+<p>A number connected to the API stops working in the WhatsApp app on a phone. The simplest setup is a new Vodacom, MTN, Cell C or Telkom SIM used only for the business. Your personal WhatsApp stays as it is.</p>
 
-<h3>3. Connect the number to the API through a platform</h3>
-<p>Meta doesn't give you a screen to send campaigns from. The API is a technical service, so you use a platform that provides the contacts list, campaign tool and shared inbox, and handles the connection. With Manteo it takes a couple of minutes: a Facebook window opens, you receive a code by SMS on the new SIM, and the number is connected.</p>
+<h3>3. Connect it to the API through a platform</h3>
+<p>Meta doesn't give you a screen to send campaigns from; the API is a technical service. The platform provides the interface (contacts, campaigns, a shared inbox) and handles the connection. On Manteo, a Facebook window opens, you receive a code by SMS on the new SIM, and the number is connected in about two minutes.</p>
 
-<h3>4. Get your message template approved by Meta</h3>
-<p>To message a customer who hasn't written to you in the last 24 hours, WhatsApp requires a <strong>template</strong> that Meta has approved. There are two main categories:</p>
-<ul>
-<li><strong>Utility</strong>: reminders, confirmations, order updates, invoices. Cheaper.</li>
-<li><strong>Marketing</strong>: specials, new products, invitations. More expensive, and Meta checks the content more strictly.</li>
-</ul>
-<p>Templates can include variables (first name, date, amount) and buttons. A utility template for a dental practice in Durban:</p>
-<div class="example">Hi {{first_name}}, a reminder of your appointment tomorrow, {{date}} at {{time}}, at Umhlanga Smiles. Can you confirm?<br>[Confirm] [Reschedule]</div>
-<p>And a marketing template for a salon in Johannesburg:</p>
-<div class="example">Hi {{first_name}} ✨ Festive special: 20% off all colour treatments this week only. Reply to this message to book your slot.<br>Reply STOP to stop receiving specials from Glow Studio Rosebank.</div>
-<p>Approval usually takes from a few minutes to 24 hours. Keep the wording plain, skip the ALL CAPS and the over-the-top promises, and most templates go through first time. Manteo prepares your first templates with you and submits them to Meta.</p>
+<h3>4. Get your template approved by Meta</h3>
+<p>To message a customer who hasn't written to you in the last 24 hours, WhatsApp requires a template that Meta has approved. Utility templates cover reminders, confirmations, order updates and invoices, and cost less. Marketing templates cover specials and invitations; they cost more and Meta reviews them more strictly.</p>
+<p>Templates can include variables (first name, date, amount) and buttons. A reminder for a dental practice in Durban might read:</p>
+<figure class="msg"><div class="bubble">Hi {{first_name}}, a reminder of your appointment tomorrow, {{date}} at {{time}}, at Umhlanga Smiles. Can you confirm?<span class="msg-btns"><span>Confirm</span><span>Reschedule</span></span></div><figcaption>Utility template</figcaption></figure>
+<p>And a special for a salon in Johannesburg:</p>
+<figure class="msg"><div class="bubble">Hi {{first_name}}, our festive special: 20% off all colour treatments, this week only. Reply to this message to book.<span class="msg-note">Reply STOP to stop receiving specials from Glow Studio Rosebank.</span></div><figcaption>Marketing template</figcaption></figure>
+<p>Approval takes anywhere from a few minutes to 24 hours. Plain wording, without capitals everywhere or inflated promises, usually goes through first time. Manteo writes and submits your first templates with you.</p>
 
 <h3>5. Import your contacts in the right format</h3>
-<p>Export your customer list from Excel, Google Sheets or your booking system with at least a name and a mobile number. Numbers must be in international format: <strong>+27 82 123 4567</strong> rather than 082 123 4567, so drop the leading 0 and add 27. Add a column for each variable you want to personalise (first name, appointment date). Remove duplicates and numbers with typos.</p>
+<p>Export your customer list with at least a name and a mobile number. Numbers need the international format: +27 82 123 4567 rather than 082 123 4567, so drop the leading 0 and add 27. Add a column for each variable (first name, appointment date), then remove duplicates and mistyped numbers.</p>
 
-<h3>6. Test on a small group, then send to everyone</h3>
-<p>Send the message to yourself and two or three colleagues first. Check how it looks on a phone, that the variables filled in correctly, and that the buttons work. Then send to the full list, or schedule it for a time your customers are free. For consumer specials, early evening often does better than first thing in the morning.</p>
+<h3>6. Test, then send</h3>
+<p>Send the message to yourself and two or three colleagues first, and check the layout, the variables and the buttons on a phone. Then send to the full list, or schedule it for a time your customers are free. For consumer specials, early evening tends to do better than first thing in the morning.</p>
 
-<h3>7. Track results and handle replies</h3>
-<p>A good platform shows how many messages were delivered and read, and how many people replied. Replies land in a shared inbox so your whole team can answer from their computers. Anyone who replies STOP must be removed from future sends automatically. That protects you under POPIA and protects your number's quality rating with Meta.</p>
+<h3>7. Follow the replies</h3>
+<p>The platform shows how many messages were delivered and read, and replies land in a shared inbox where the whole team can answer from a computer. Anyone who replies STOP should drop out of future sends automatically. That keeps you within POPIA and protects your number's quality rating.</p>
 
-<h2>Why business numbers get banned, and how to avoid it</h2>
-<p>WhatsApp doesn't ban a number for sending a lot of messages. It bans numbers because recipients don't want the messages, or because the sending tool is not allowed. The usual causes:</p>
+<h2>Why business numbers get banned</h2>
+<p>WhatsApp doesn't ban a number for sending a lot of messages. It bans numbers because recipients don't want the messages, or because the tool isn't allowed. The usual causes, roughly in order:</p>
 <ul>
-<li><strong>Unofficial software</strong> that automates WhatsApp Web or the phone app. This is the biggest one.</li>
-<li><strong>Messaging strangers</strong>: bought lists, numbers scraped from groups or directories. Many people block or report, and your quality rating drops.</li>
-<li><strong>Too many specials</strong> to the same people. One or two a month is plenty for most businesses.</li>
-<li><strong>No easy way to opt out.</strong> A customer who can't find how to stop your messages taps Block instead.</li>
+<li>unofficial software that drives WhatsApp Web or the phone app;</li>
+<li>messages to strangers, from bought lists or numbers scraped from groups and directories, which many people block or report;</li>
+<li>too many specials to the same people, when one or two a month is plenty for most businesses;</li>
+<li>no easy way to opt out, so a customer who wants the messages to stop taps Block instead.</li>
 </ul>
-<p>On the official API, Meta gives each number a quality rating (green, yellow or red) that you can watch. If it drops, you can see it and fix the cause before your sending is limited.</p>
+<p>On the official API, Meta gives each number a quality rating of green, yellow or red. You can watch it drop and fix the cause before your sending is limited.</p>
 
 <h2>What it costs in South Africa</h2>
-<p>There are two separate costs:</p>
-<ul>
-<li><strong>Messages, paid to Meta.</strong> Since July 2025 Meta charges per template message, billed in US dollars. For South African numbers, recently published rate tables put a marketing message at about 3.8 US cents (roughly R0.65 to R0.75) and a utility message at about 1 US cent (under R0.20). Since 1 October 2026, Meta also charges for replies sent inside the 24-hour customer service window beyond a monthly free allowance. Check Meta's current rate card before you budget a big campaign.</li>
-<li><strong>Your platform's subscription.</strong> This varies a lot: some providers charge a monthly fee in dollars or euros, enterprise providers quote per project, and Manteo charges one flat monthly price with a 14-day free trial (see <a href="../../../#tarifs">pricing</a>).</li>
-</ul>
-<p>Example: a physio practice that sends 500 appointment reminders and one special to 300 patients in a month pays Meta roughly R80 to R90 for the reminders and around R200 to R225 for the special, so about R300 in messages.</p>
+<p>Two costs add up. The first is the messages, paid to Meta in US dollars: since July 2025, every template message is charged. Recent rate tables put a marketing message to a South African number at about 3.8 US cents (roughly R0.65 to R0.75) and a utility message at about 1 US cent (under R0.20). Since 1 October 2026, replies inside the 24-hour customer service window are also charged beyond a monthly free allowance, so check Meta's current rate card before budgeting a large campaign.</p>
+<p>The second is the platform. Prices vary a lot: many providers charge a monthly fee in dollars or euros, enterprise providers quote per project, and Manteo has one flat monthly price with a 14-day free trial (see <a href="../../../#tarifs">pricing</a>).</p>
+<p>A physio practice that sends 500 appointment reminders and one special to 300 patients in a month pays Meta roughly R80 to R90 for the reminders and R200 to R225 for the special: about R300 in messages.</p>
 
-<h2>POPIA: what the law says about WhatsApp marketing</h2>
-<p>Section 69 of the Protection of Personal Information Act (POPIA) covers direct marketing by electronic communication, which includes SMS, email and messaging apps. In short:</p>
-<ul>
-<li>You need the person's <strong>consent</strong> before sending them marketing, and you may ask for it only once if they haven't refused before.</li>
-<li>Without fresh consent, you may market to an <strong>existing customer</strong> only about your own similar products or services, and only if they had a chance to opt out when you collected their details.</li>
-<li>Every marketing message must say <strong>who it's from</strong> and give a way to <strong>stop receiving messages</strong>.</li>
-<li>Keep records of who consented and who opted out.</li>
-</ul>
-<p>The Information Regulator published a guidance note on direct marketing that goes into more detail. Appointment reminders and order updates are generally service messages rather than marketing, but promotions are marketing whatever channel you use. This guide is general information, not legal advice.</p>
+<h2>What POPIA says</h2>
+<p>Section 69 of the Protection of Personal Information Act covers direct marketing by electronic communication, which includes SMS, email and messaging apps. You need a person's consent before sending them marketing, and you may ask for it only once if they haven't refused before. Without that consent, you can market to an existing customer only about your own similar products or services, and only if they had a chance to opt out when you collected their details. Every marketing message must say who it's from and how to stop receiving messages, and you should keep a record of who agreed and who opted out.</p>
+<p>The Information Regulator's guidance note on direct marketing goes into more detail. Appointment reminders and order updates are generally service messages, but promotions are marketing on any channel. This guide is general information, not legal advice.</p>
 
-<h2>Which tools to use in South Africa</h2>
-<p>Several platforms use the official API and work for South African businesses. The right one depends on your size and what you need:</p>
+<h2>Which tools to compare</h2>
+<p>Several platforms use the official API and work for South African businesses:</p>
 <ul>
-<li><strong>Manteo</strong>: built for small and medium businesses that want reminders, campaigns and follow-ups without technical setup. Its AI assistant, Yasmine, answers customers 24/7 in any language, even voice notes, and messages you on your personal WhatsApp when she needs you. One flat monthly price, 14-day free trial, and the team sets everything up with you.</li>
-<li><strong>Wati</strong>: a widely used international platform with strong campaign and chatbot tools, popular with growing teams.</li>
-<li><strong>Clickatell</strong>: founded in South Africa, with deep roots in SMS and chat commerce, a strong choice for large enterprises and retailers with big volumes and custom projects.</li>
-<li><strong>AiSensy</strong>: a lower-cost option with a free plan for testing, aimed at marketers who mainly send campaigns.</li>
-<li><strong>Respond.io</strong>: suited to sales and support teams that handle several channels (WhatsApp, Instagram, email) in one inbox, at a higher price point.</li>
-<li><strong>Twilio or 360dialog</strong>: for businesses with developers who want to build their own tools on the API.</li>
+<li><strong>Manteo</strong>, built for small and medium businesses that want reminders, campaigns and follow-ups without a technical setup. Its AI assistant, Yasmine, answers customers around the clock in any language, voice notes included, and messages you on your own WhatsApp when she needs you. One flat monthly price, a 14-day free trial, and the team sets things up with you.</li>
+<li><strong>Wati</strong>, a widely used international platform with solid campaign and chatbot tools, popular with growing teams.</li>
+<li><strong>Clickatell</strong>, founded in South Africa, with long experience in SMS and chat commerce; a fit for large retailers and enterprises with big volumes and custom projects.</li>
+<li><strong>AiSensy</strong>, a lower-cost option with a free plan for testing, aimed at marketers who mostly send campaigns.</li>
+<li><strong>Respond.io</strong>, for sales and support teams handling several channels (WhatsApp, Instagram, email) in one inbox, at a higher price point.</li>
+<li><strong>Twilio</strong> or <strong>360dialog</strong>, for businesses with developers who want to build their own tools on the API.</li>
 </ul>
-<p>If you mainly want customers to get their reminders and your specials, and someone to answer their questions after hours, an all-in-one platform is enough. If you have an in-house tech team and very custom needs, a developer option may suit you better.</p>
+<p>If you mainly want customers to get their reminders and your specials, and someone to answer them after hours, an all-in-one platform is enough. A developer option makes more sense with an in-house tech team and very custom needs.</p>
+<p>To try it with Manteo, <a href="https://app.manteo.io/#/signup">create an account</a>: you connect your number in a couple of minutes and the team helps you write your first messages.</p>
+  </div>
+  <section class="cta"><h2>Try Manteo free for 14 days</h2><p>Campaigns, reminders and an AI assistant that replies in any language, even to voice notes, on WhatsApp's official API. No contract.</p><div class="row"><a class="primary" href="https://app.manteo.io/#/signup">Start your free trial</a><a class="text" href="https://wa.me/212730516606?text=Hi%2C%20I'd%20like%20a%20demo%20of%20Manteo">Ask for a demo on WhatsApp</a></div></section>
+  <section class="faq"><h2>FAQ</h2><details><summary>Can I send bulk WhatsApp messages for free in South Africa?</summary><p>Only in a limited way. Broadcast lists in the WhatsApp Business app are free but hold up to 256 contacts per list, and only people who saved your number receive the message. For larger or regular sends you need the WhatsApp Business API, where Meta charges for each message you start.</p></details><details><summary>How much does it cost to send 1,000 WhatsApp marketing messages in South Africa?</summary><p>Meta's fee for a marketing message to a South African number is about 3.8 US cents, so 1,000 messages cost around $38, or roughly R650 to R750 depending on the exchange rate. Utility messages such as reminders cost about a quarter of that. Your platform's monthly fee comes on top.</p></details><details><summary>Is WhatsApp marketing legal under POPIA?</summary><p>Yes, if you follow section 69 of POPIA. Electronic direct marketing needs the person's consent, unless they are an existing customer who bought something similar from you, got a chance to opt out when you collected their details, and can opt out in every message. Each message must say who it is from and how to stop receiving messages. This is general information, not legal advice.</p></details><details><summary>How many WhatsApp messages can I send per day with the API?</summary><p>New businesses start with 250 unique recipients per rolling 24 hours for messages they start. Verifying your business with Meta raises this to 2,000, and it then grows automatically to 10,000, 100,000 and unlimited as long as your message quality stays high.</p></details><details><summary>Can I use my existing WhatsApp number?</summary><p>Yes, but a number connected to the API can no longer be used in the normal WhatsApp or WhatsApp Business app on a phone. Most businesses use a dedicated SIM for the API and keep their personal WhatsApp as it is.</p></details></section>
+</article>
 
-<h2>Checklist</h2>
-<ol>
-<li>Customers who agreed to hear from you, with a record of their consent.</li>
-<li>A dedicated number connected to the official API through a platform.</li>
-<li>A Meta-approved template, with a clear sender name and opt-out for marketing.</li>
-<li>Contacts in +27 format, tested on a small group first.</li>
-<li>Replies and opt-outs handled, every time.</li>
-</ol>
-<p>You can do all of this with Manteo today: <a href="https://app.manteo.io/#/signup">create your account</a>, connect your number in a couple of minutes, and the team will help you write your first messages.</p>
-    </div>
-    <section class="cta"><h2>Try Manteo free for 14 days</h2><p>Campaigns, reminders and an AI assistant that replies in any language, even to voice notes, on WhatsApp's official API. No contract.</p><div class="row"><a class="btn btn-dark" href="https://app.manteo.io/#/signup">Get started</a><a class="btn btn-ghost" href="https://wa.me/212730516606?text=Hi%2C%20I'd%20like%20a%20demo%20of%20Manteo">Ask for a demo on WhatsApp</a></div></section>
-    <section class="faq"><h2>FAQ</h2><details><summary>Can I send bulk WhatsApp messages for free in South Africa?</summary><p>Only in a limited way. Broadcast lists in the WhatsApp Business app are free but hold up to 256 contacts per list, and only people who saved your number receive the message. For larger or regular sends you need the WhatsApp Business API, where Meta charges for each message you start.</p></details><details><summary>How much does it cost to send 1,000 WhatsApp marketing messages in South Africa?</summary><p>Meta's fee for a marketing message to a South African number is about 3.8 US cents, so 1,000 messages cost around $38, or roughly R650 to R750 depending on the exchange rate. Utility messages such as reminders cost about a quarter of that. Your platform's monthly fee comes on top.</p></details><details><summary>Is WhatsApp marketing legal under POPIA?</summary><p>Yes, if you follow section 69 of POPIA. Electronic direct marketing needs the person's consent, unless they are an existing customer who bought something similar from you, got a chance to opt out when you collected their details, and can opt out in every message. Each message must say who it is from and how to stop receiving messages. This is general information, not legal advice.</p></details><details><summary>How many WhatsApp messages can I send per day with the API?</summary><p>New businesses start with 250 unique recipients per rolling 24 hours for messages they start. Verifying your business with Meta raises this to 2,000, and it then grows automatically to 10,000, 100,000 and unlimited as long as your message quality stays high.</p></details><details><summary>Can I use my existing WhatsApp number?</summary><p>Yes, but a number connected to the API can no longer be used in the normal WhatsApp or WhatsApp Business app on a phone. Most businesses use a dedicated SIM for the API and keep their personal WhatsApp as it is.</p></details></section>
-  </article>
-  
 </main>
-<footer><div class="wrap"><div class="row">
-  <div><a class="logo" href="../../../en/" style="margin-bottom:10px"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1l5 10 10 5-10 5-5 10-5-10L1 16l10-5z" fill="#f67a31"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>Manteo</a><p>The WhatsApp Business platform by MFP Solutions.</p></div>
-  <div><a href="../../../en/blog/">Blog</a><a href="../../../blog/">Français</a><a href="../../../en/confidentialite.html">Privacy</a><a href="../../../en/conditions.html">Terms</a><a href="https://wa.me/212730516606">WhatsApp</a></div>
-</div><p style="margin-top:20px">© 2026 MFP SOLUTIONS SARL AU · WhatsApp is a trademark of Meta Platforms, Inc.</p></div></footer>
+<footer><div class="foot-in">
+  <div><a class="logo" href="../../../en/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1l5 10 10 5-10 5-5 10-5-10L1 16l10-5z" fill="#f67a31"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>Manteo</a><p style="margin-top:10px">The WhatsApp Business platform by MFP Solutions.</p></div>
+  <nav><a href="../../../en/blog/">Blog</a><a href="../../../blog/">Français</a><a href="../../../en/confidentialite.html">Privacy</a><a href="../../../en/conditions.html">Terms</a><a href="https://wa.me/212730516606">WhatsApp</a></nav>
+  <p class="fine">© 2026 MFP SOLUTIONS SARL AU · WhatsApp is a trademark of Meta Platforms, Inc.</p>
+</div></footer>
 </body>
 </html>
