@@ -20,8 +20,12 @@ Key facts:
 
 ## Articles en français (Maroc)
 
+- [WhatsApp Business ou API WhatsApp Business : laquelle choisir au Maroc ?](https://manteo.io/blog/whatsapp-business-ou-api-maroc/): Application gratuite ou API officielle : ce que chacune permet, ce qu'elle coûte et à partir de quand une entreprise marocaine a intérêt à passer à l'API.
+- [Les meilleurs outils pour envoyer des campagnes WhatsApp au Maroc en 2026](https://manteo.io/blog/meilleurs-outils-campagnes-whatsapp-maroc/): Manteo, Wati, Respond.io, ChatDaddy, AiSensy, Brevo, Twilio et 360dialog : ce que chaque outil fait bien, comment il facture et lequel choisir pour une entreprise marocaine.
 - [Comment envoyer un message WhatsApp à tous ses clients au Maroc sans risquer le blocage](https://manteo.io/blog/envoyer-message-whatsapp-en-masse-maroc/): La bonne méthode pour écrire à tous vos clients sur WhatsApp au Maroc : API officielle, consentement, modèle validé par Meta, coûts en dirhams et outils à comparer.
 
 ## Articles in English (South Africa)
 
+- [WhatsApp Business app vs WhatsApp Business API: which one does a South African business need?](https://manteo.io/en/blog/whatsapp-business-app-vs-api-south-africa/): The free WhatsApp Business app or the official API: what each can do, what each costs in South Africa, and the signs it's time to move to the API.
+- [Best WhatsApp Business API providers in South Africa (2026)](https://manteo.io/en/blog/best-whatsapp-business-api-providers-south-africa/): Manteo, Wati, Clickatell, Turn.io, Respond.io, AiSensy, Twilio and 360dialog compared for South African businesses: what each does best, how it charges, and how to choose.
 - [How to send bulk WhatsApp messages in South Africa without getting your number banned](https://manteo.io/en/blog/send-bulk-whatsapp-messages-south-africa/): The safe way for South African businesses to message all their customers on WhatsApp: the official API, POPIA consent, Meta-approved templates, real costs and tools to compare.
