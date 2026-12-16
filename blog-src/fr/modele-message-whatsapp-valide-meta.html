@@ -1,0 +1,81 @@
+---json
+{
+  "slug": "modele-message-whatsapp-valide-meta",
+  "title": "Créer un modèle de message WhatsApp validé par Meta (exemples prêts à copier)",
+  "metaTitle": "Modèle de message WhatsApp validé par Meta : règles et exemples · Manteo",
+  "description": "Les règles de Meta pour faire valider un modèle WhatsApp du premier coup, la bonne catégorie, les erreurs qui font refuser un modèle et huit exemples prêts à copier pour une entreprise marocaine.",
+  "date": "2026-12-16",
+  "about": "Créer et faire valider par Meta un modèle de message WhatsApp Business pour une entreprise au Maroc",
+  "answer": "<p>Pour écrire à un client en dehors des 24 heures qui suivent son dernier message, l'API WhatsApp Business impose un modèle validé par Meta. Un modèle passe du premier coup s'il a un nom en minuscules avec des tirets bas, la bonne catégorie (utilitaire pour un rappel ou une confirmation sans aucune offre, marketing pour tout le reste), des variables numérotées dans l'ordre comme {{1}} et {{2}} qui ne sont ni au tout début ni à la toute fin du texte, un exemple pour chaque variable, et un texte assez long autour des variables. Meta rend sa décision en 24 heures au plus, souvent en quelques minutes. Les exemples de cet article respectent ces règles et peuvent être copiés tels quels.</p>",
+  "faq": [
+    {"q": "Combien de temps faut-il pour qu'un modèle soit validé ?", "a": "Meta annonce une décision en 24 heures au plus. Dans la pratique, la plupart des modèles simples sont validés en quelques minutes. Un modèle refusé peut être corrigé et soumis à nouveau, ou faire l'objet d'un recours, lui aussi traité en 24 heures."},
+    {"q": "Puis-je écrire mon modèle en darija ?", "a": "Oui. Chaque modèle est créé dans une langue choisie dans la liste de Meta, et le texte peut être écrit en arabe ou en caractères latins. Meta ne traduit rien : si vous voulez une version en français et une en arabe, créez deux modèles du même nom dans les deux langues."},
+    {"q": "Pourquoi mon rappel a-t-il été classé en marketing ?", "a": "Parce qu'il contient probablement une incitation, même légère : une remise, un « profitez-en » ou un lien vers vos offres. Meta classe en marketing tout modèle qui mélange information et promotion. Retirez la partie commerciale et soumettez un nouveau modèle utilitaire."},
+    {"q": "Combien de modèles peut-on créer ?", "a": "Un compte WhatsApp Business peut créer 100 modèles par heure. Tant que l'entreprise n'est pas vérifiée par Meta, la limite est de 250 modèles par compte, et elle monte jusqu'à 6 000 une fois l'entreprise vérifiée et le nom d'affichage approuvé."},
+    {"q": "Peut-on modifier un modèle déjà validé ?", "a": "Oui, mais chaque modification relance une vérification par Meta. Pour une petite correction, c'est rapide. Pour un changement de fond, il est souvent plus simple de créer un nouveau modèle."}
+  ],
+  "related": ["envoyer-message-whatsapp-en-masse-maroc", "cout-api-whatsapp-business-maroc", "whatsapp-business-ou-api-maroc"]
+}
+---
+<p>Avec l'API WhatsApp Business, vous ne pouvez pas écrire librement à un client qui ne vous a pas contacté dans les dernières 24 heures. Pour un rappel de rendez-vous, une confirmation de commande ou une promotion, il faut un modèle : un message type, avec des variables comme le prénom ou la date, que Meta relit et valide avant le premier envoi. Bien écrit, il passe en quelques minutes. Mal écrit, il est refusé ou classé dans une catégorie plus chère. Voici les règles qui comptent, et huit exemples prêts à adapter.</p>
+
+<h2>Ce qu'est un modèle, et quand il est obligatoire</h2>
+<p>Quand un client vous écrit, une fenêtre de 24 heures s'ouvre pendant laquelle vous pouvez lui répondre librement. En dehors de cette fenêtre, et pour tout message que vous envoyez en premier, l'API n'accepte que des modèles validés. C'est le cas des rappels envoyés la veille, des campagnes envoyées à vos clients, des relances de devis et des confirmations de commande.</p>
+<p>Un modèle se compose de quatre parties :</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Partie</th><th>À quoi elle sert</th><th>Limite</th></tr></thead>
+<tbody>
+<tr><td>En-tête (facultatif)</td><td>Un titre court, ou une image, une vidéo ou un document PDF</td><td>60 caractères, une variable au plus</td></tr>
+<tr><td>Corps</td><td>Le message lui-même, avec ses variables</td><td>1 024 caractères</td></tr>
+<tr><td>Pied de page (facultatif)</td><td>Une mention courte, par exemple pour se désinscrire</td><td>60 caractères</td></tr>
+<tr><td>Boutons (facultatifs)</td><td>Réponses rapides comme Confirmer, lien vers un site, appel</td><td>10 au total, libellés de 25 caractères</td></tr>
+</tbody></table></div>
+<p>Parmi les boutons, vous pouvez mettre jusqu'à deux liens et un seul bouton d'appel. Au-delà de trois boutons, WhatsApp en affiche deux et range les autres derrière « Voir toutes les options » : pour un rappel, deux boutons suffisent.</p>
+
+<h2>Choisir la bonne catégorie</h2>
+<p>Meta classe chaque modèle dans une des trois catégories, et la catégorie fixe le prix de chaque envoi. Un message marketing coûte presque deux fois plus qu'un message utilitaire vers un numéro marocain (le détail est dans notre article sur <a href="{{blog}}cout-api-whatsapp-business-maroc/">le coût de l'API au Maroc</a>).</p>
+<ul>
+<li><strong>Utilitaire</strong> : un message lié à une commande, un rendez-vous ou un compte précis du client, sans aucune intention commerciale. Rappel, confirmation, suivi de livraison, facture.</li>
+<li><strong>Marketing</strong> : tout ce qui vise à vendre ou à faire revenir le client. Promotion, nouveauté, invitation, message de fidélité.</li>
+<li><strong>Authentification</strong> : les codes de connexion à usage unique, avec un texte imposé par Meta.</li>
+</ul>
+<p>Le piège le plus courant : ajouter une offre à un message utile. « Votre commande est en route. Profitez de -10 % sur la prochaine » est un message marketing, et Meta le classera comme tel. Un modèle déclaré utilitaire mais jugé promotionnel passe automatiquement en marketing, avec un jour de préavis, puis sans préavis si le compte a déjà reçu un avertissement. Vous pouvez demander un réexamen depuis l'espace d'assistance de Meta, mais le plus simple est de garder vos rappels purement informatifs.</p>
+
+<h2>Les règles qui font valider un modèle</h2>
+<ol>
+<li>Donnez-lui un nom en minuscules, avec des chiffres et des tirets bas seulement : <em>rappel_rdv_veille</em>, pas « Rappel RDV ».</li>
+<li>Numérotez les variables dans l'ordre, entre doubles accolades : {{1}}, {{2}}, {{3}}. Pas de saut ({{1}} puis {{3}}), pas d'espace entre les accolades, pas de signe comme # ou % à l'intérieur.</li>
+<li>Ne commencez pas et ne terminez pas le corps par une variable. « {{1}}, votre rendez-vous… » est refusé. « Bonjour {{1}}, votre rendez-vous… » passe.</li>
+<li>Gardez assez de texte autour des variables. Un message de huit mots avec quatre variables est refusé, car Meta ne peut pas savoir ce qu'il contiendra vraiment.</li>
+<li>Fournissez un exemple réaliste pour chaque variable lors de la soumission (« Samira », « jeudi 18 décembre à 10h30 »). Sans exemple, le modèle est refusé.</li>
+<li>Ne demandez jamais de numéro de carte bancaire, de RIB complet ou de numéro de CIN. Les quatre derniers chiffres sont acceptés.</li>
+<li>Pas de menace ni de pression : « sans paiement sous 48h, nous engagerons des poursuites » est refusé. Une relance polie avec une date passe.</li>
+<li>N'envoyez pas deux fois le même texte sous deux noms différents : un modèle identique à un modèle existant est refusé.</li>
+</ol>
+<p>Depuis octobre 2025, les modèles qui enfreignent les règles sur les variables sont bloqués dès leur création, ce qui évite au moins d'attendre un refus.</p>
+
+<h2>Huit exemples prêts à copier</h2>
+<p>Remplacez le nom du commerce et adaptez le ton. Les variables sont indiquées entre accolades, avec un exemple à donner à Meta.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Usage et catégorie</th><th>Texte du corps</th><th>Boutons</th></tr></thead>
+<tbody>
+<tr><td>Rappel de rendez-vous (utilitaire)</td><td>Bonjour {{1}}, nous vous rappelons votre rendez-vous au Cabinet dentaire Anfa le {{2}}. Merci de confirmer votre présence ou de nous indiquer si vous souhaitez le déplacer.</td><td>Confirmer · Reporter</td></tr>
+<tr><td>Confirmation de commande COD (utilitaire)</td><td>Bonjour {{1}}, nous avons bien reçu votre commande n° {{2}} d'un montant de {{3}} MAD, payable à la livraison. Pouvez-vous confirmer qu'elle est correcte avant l'expédition ?</td><td>Je confirme · Modifier</td></tr>
+<tr><td>Commande expédiée (utilitaire)</td><td>Bonjour {{1}}, votre commande n° {{2}} a été remise au livreur aujourd'hui. Elle arrivera à {{3}} sous 24 à 48 heures. Gardez votre téléphone à portée de main pour l'appel du livreur.</td><td>Aucun</td></tr>
+<tr><td>Relance de paiement (utilitaire)</td><td>Bonjour {{1}}, la facture n° {{2}} d'un montant de {{3}} MAD arrive à échéance le {{4}}. Si le règlement est déjà fait, vous pouvez ignorer ce message. Pour toute question, répondez simplement ici.</td><td>Lien vers la facture</td></tr>
+<tr><td>Relance de devis (marketing)</td><td>Bonjour {{1}}, vous avez reçu notre devis pour {{2}} la semaine dernière. Avez-vous des questions ou souhaitez-vous que nous l'ajustions ? Nous restons disponibles pour en parler.</td><td>J'ai une question · Pas intéressé</td></tr>
+<tr><td>Promotion (marketing)</td><td>Bonjour {{1}}, cette semaine au Salon Yasmina à Rabat, les soins du visage sont à -20 % jusqu'au {{2}}. Réservez votre créneau directement ici en répondant à ce message.</td><td>Réserver · Ne plus recevoir</td></tr>
+<tr><td>Nouvel arrivage (marketing)</td><td>Bonjour {{1}}, la nouvelle collection est arrivée dans notre boutique de Tanger. Découvrez les modèles en ligne ou passez nous voir, nous vous gardons votre taille sur demande.</td><td>Voir la collection · Ne plus recevoir</td></tr>
+<tr><td>Client inactif (marketing)</td><td>Bonjour {{1}}, cela fait un moment que nous ne vous avons pas vu à la salle. Votre coach vous propose une séance de reprise offerte cette semaine. Voulez-vous réserver un créneau ?</td><td>Oui · Ne plus recevoir</td></tr>
+</tbody></table></div>
+<p>Remarquez deux détails. Les rappels n'ont aucune offre, pour rester en utilitaire. Et chaque modèle marketing propose un bouton pour ne plus recevoir de messages : ce n'est pas exigé par Meta, mais c'est le moyen le plus simple de respecter le choix de vos clients et de protéger votre numéro contre les signalements. Notre <a href="{{blog}}envoyer-message-whatsapp-en-masse-maroc/">guide de l'envoi en masse</a> explique aussi le consentement demandé par la loi 09-08.</p>
+
+<h2>Soumettre et suivre un modèle</h2>
+<ol>
+<li>Créez le modèle depuis votre plateforme ou depuis le gestionnaire WhatsApp de Meta : nom, catégorie, langue, puis les parties du message.</li>
+<li>Ajoutez un exemple pour chaque variable et, pour un en-tête image, une image d'exemple.</li>
+<li>Soumettez. Le statut passe à « en attente », puis à « actif » ou « refusé ». Vous êtes prévenu par e-mail et dans l'interface.</li>
+<li>En cas de refus, lisez le motif, corrigez le texte et soumettez à nouveau. Si vous pensez que Meta s'est trompé, vous pouvez faire un recours.</li>
+<li>Avant d'envoyer à toute votre liste, testez le modèle sur votre propre numéro pour vérifier l'affichage des variables et des boutons.</li>
+</ol>
+<p>Manteo envoie vos campagnes et vos rappels avec l'API officielle de WhatsApp, donc avec des modèles validés par Meta, et les clients qui répondent STOP ne reçoivent plus vos promotions. Vous pouvez <a href="{{signup}}">créer un compte</a> et essayer 14 jours gratuitement, puis consulter les <a href="{{root}}#tarifs">tarifs</a>. Si vous hésitez encore entre l'application et l'API, lisez <a href="{{blog}}whatsapp-business-ou-api-maroc/">WhatsApp Business ou API</a>.</p>
