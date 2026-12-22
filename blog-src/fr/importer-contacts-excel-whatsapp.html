@@ -1,0 +1,62 @@
+---json
+{
+  "slug": "importer-contacts-excel-whatsapp",
+  "title": "Importer ses contacts Excel dans WhatsApp sans les enregistrer un par un",
+  "metaTitle": "Importer des contacts Excel dans WhatsApp (sans saisie manuelle) · Manteo",
+  "description": "Comment passer une liste de clients Excel dans WhatsApp en quelques minutes : préparer les numéros au format +212, les importer avec Google Contacts sur Android ou iPhone, ou leur écrire sans les enregistrer.",
+  "date": "2026-12-23",
+  "about": "Importer une liste de contacts Excel dans WhatsApp ou WhatsApp Business au Maroc",
+  "answer": "<p>WhatsApp n'a pas de bouton pour importer un fichier Excel : l'application lit simplement les contacts de votre téléphone. La méthode la plus rapide consiste à mettre les numéros au format international (+212 suivi de 9 chiffres), à enregistrer le fichier en CSV, à l'importer dans Google Contacts depuis un ordinateur (3 000 contacts par import au maximum), puis à synchroniser ce compte Google sur votre téléphone Android ou iPhone. Après une actualisation, les contacts apparaissent dans WhatsApp. Si votre but est d'envoyer un message à toute la liste, vous n'avez même pas besoin de les enregistrer : l'API WhatsApp Business envoie directement à des numéros tirés d'un fichier, à condition que les clients aient accepté vos messages.</p>",
+  "faq": [
+    {"q": "Peut-on importer un fichier Excel directement dans WhatsApp Business ?", "a": "Non. L'application WhatsApp Business, comme WhatsApp, utilise les contacts enregistrés dans le téléphone et n'a pas de fonction d'import de fichier. Il faut passer par le carnet d'adresses du téléphone, par exemple avec Google Contacts, ou par une plateforme qui utilise l'API WhatsApp Business."},
+    {"q": "Combien de contacts peut-on importer dans Google Contacts ?", "a": "Google indique 3 000 contacts au maximum par import et 25 000 contacts au total par compte. Pour une liste plus longue, découpez le fichier en plusieurs CSV et importez-les l'un après l'autre."},
+    {"q": "Pourquoi mes contacts importés n'apparaissent-ils pas dans WhatsApp ?", "a": "Le plus souvent, le numéro n'est pas au format international, ou WhatsApp n'a pas encore relu le carnet d'adresses. Vérifiez que chaque numéro commence par +212, que WhatsApp a l'autorisation d'accéder à vos contacts, puis actualisez la liste depuis l'écran d'une nouvelle discussion. Seuls les contacts qui ont un compte WhatsApp s'affichent."},
+    {"q": "Une liste de diffusion suffit-elle une fois les contacts importés ?", "a": "Pour un petit nombre de clients, elle peut dépanner. Mais une liste est limitée à 256 contacts, et seules les personnes qui ont enregistré votre numéro reçoivent le message. Pour une vraie campagne, l'API est plus fiable."},
+    {"q": "Ai-je le droit d'écrire à tous les numéros de mon fichier ?", "a": "Seulement aux clients qui ont accepté de recevoir vos messages. La loi 09-08 encadre l'utilisation des données personnelles au Maroc, et des envois à des personnes qui ne vous connaissent pas entraînent vite des signalements, qui peuvent faire bloquer votre numéro."}
+  ],
+  "related": ["envoyer-message-whatsapp-en-masse-maroc", "whatsapp-business-ou-api-maroc", "modele-message-whatsapp-valide-meta"]
+}
+---
+<p>Beaucoup d'entreprises marocaines ont leur liste de clients dans un fichier Excel : un export de la caisse, une liste de patients, les inscrits d'une école, les commandes d'une boutique en ligne. Le jour où il faut les prévenir sur WhatsApp, personne n'a envie de saisir 400 numéros à la main. Bonne nouvelle : ce n'est pas nécessaire. Voici comment préparer le fichier, faire apparaître les contacts dans WhatsApp en quelques minutes, ou leur écrire sans même les enregistrer.</p>
+
+<h2>Étape 1 : mettre les numéros au bon format</h2>
+<p>C'est l'étape qui fait échouer la plupart des imports. WhatsApp demande que les numéros soient enregistrés au format international complet. Pour un mobile marocain, cela donne +212 suivi des 9 chiffres qui viennent après le 0 : <em>0612345678</em> devient <em>+212612345678</em>.</p>
+<p>Excel ajoute souvent un piège : il considère le numéro comme un nombre et supprime le 0 du début. Votre colonne contient alors <em>612345678</em>. Une seule formule règle les deux cas. Si les numéros sont en colonne A, écrivez dans une colonne vide :</p>
+<p><code>="+212"&amp;DROITE(SUBSTITUE(A2;" ";"");9)</code></p>
+<p>Elle retire les espaces, garde les 9 derniers chiffres et ajoute +212 devant. Dans un Excel en anglais, la même formule s'écrit <code>="+212"&amp;RIGHT(SUBSTITUTE(A2," ",""),9)</code>. Recopiez-la sur toute la colonne, puis vérifiez quelques lignes. Avant cela, utilisez Rechercher et remplacer pour retirer les points et les tirets s'il y en a. Les numéros étrangers, par exemple ceux de vos clients MRE en France, ne doivent pas passer par cette formule : gardez leur indicatif de pays.</p>
+<p>Gardez ensuite une colonne pour le prénom, une pour le nom si vous l'avez, et la colonne des numéros corrigés. Supprimez les doublons (Données, puis Supprimer les doublons) pour ne pas créer deux fois le même client.</p>
+
+<h2>Étape 2 : importer le fichier dans Google Contacts</h2>
+<p>Google Contacts accepte les fichiers CSV et vCard, et il fonctionne aussi bien pour un Android que pour un iPhone.</p>
+<ol>
+<li>Dans Excel, choisissez Fichier, Enregistrer sous, puis le format <em>CSV UTF-8</em>. Ce format conserve les accents et les prénoms écrits en arabe.</li>
+<li>Sur un ordinateur, ouvrez Google Contacts avec le compte Google de votre téléphone professionnel.</li>
+<li>Cliquez sur Importer dans le menu de gauche, puis sur Sélectionner un fichier, choisissez votre CSV et validez.</li>
+</ol>
+<p>Si les colonnes ne tombent pas au bon endroit, Google propose un modèle de tableau à copier : collez-y vos prénoms, noms et numéros sans toucher à la ligne d'en-tête, téléchargez-le en CSV et importez-le. Google limite chaque import à 3 000 contacts et un compte à 25 000 contacts au total. Au-delà de 3 000, découpez simplement votre fichier en plusieurs parties.</p>
+<p>Un conseil : créez un libellé dans Google Contacts, par exemple « Clients 2026 », et ajoutez-y les contacts importés. Vous les retrouverez facilement, et vous pourrez les supprimer d'un coup si besoin.</p>
+
+<h2>Étape 3 : synchroniser le téléphone et actualiser WhatsApp</h2>
+<h3>Sur Android</h3>
+<p>Si le téléphone est connecté au même compte Google, les contacts arrivent seuls en quelques minutes. Vérifiez dans les paramètres du compte Google que la synchronisation des contacts est activée. Ouvrez ensuite WhatsApp, appuyez sur l'icône de nouvelle discussion, puis sur le menu à trois points et sur Actualiser.</p>
+<h3>Sur iPhone</h3>
+<p>Ouvrez Réglages, puis Apps, Contacts, et Ajouter un compte (ou Comptes si un compte Google est déjà présent). Choisissez Google, connectez-vous et activez les contacts. Ouvrez l'app Contacts pour lancer la synchronisation. WhatsApp lit ensuite le carnet d'adresses de l'iPhone, à condition d'en avoir l'autorisation dans Réglages, Apps, WhatsApp.</p>
+<p>Si certains noms n'apparaissent pas, revenez d'abord au format du numéro : c'est la cause la plus fréquente. Seules les personnes qui ont un compte WhatsApp s'affichent, ce qui vous donne au passage une idée du nombre de clients joignables.</p>
+
+<h2>Écrire à la liste sans enregistrer les contacts</h2>
+<p>Enregistrer 400 clients dans votre téléphone a un intérêt si vous voulez voir leur nom quand ils vous écrivent. Mais si votre but est d'envoyer un rappel ou une offre à toute la liste, il existe plus simple.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Méthode</th><th>Ce qu'elle permet</th><th>Sa limite</th></tr></thead>
+<tbody>
+<tr><td>Lien wa.me</td><td>Ouvrir une discussion avec un numéro sans l'enregistrer, par exemple wa.me/212612345678</td><td>Un client à la fois, envoi à la main</td></tr>
+<tr><td>Liste de diffusion (application)</td><td>Envoyer le même message à plusieurs contacts enregistrés</td><td>256 contacts par liste, et seuls ceux qui ont enregistré votre numéro le reçoivent</td></tr>
+<tr><td>API WhatsApp Business</td><td>Envoyer un modèle validé par Meta à des numéros tirés d'un fichier, avec le prénom de chacun</td><td>Payant par message, et un modèle validé est obligatoire</td></tr>
+</tbody></table></div>
+<p>Le lien wa.me suit une règle simple donnée par WhatsApp : le numéro complet au format international, sans le +, sans zéros devant, sans espaces ni tirets. Pratique pour répondre à un client précis, pas pour une campagne.</p>
+<p>Avec l'API, le fichier Excel devient directement votre liste d'envoi. Chaque client reçoit un message à son nom, et ceux qui répondent STOP sont retirés. Le fonctionnement et les règles à respecter sont détaillés dans notre <a href="{{blog}}envoyer-message-whatsapp-en-masse-maroc/">guide de l'envoi en masse</a>, et la différence avec l'application dans <a href="{{blog}}whatsapp-business-ou-api-maroc/">WhatsApp Business ou API</a>.</p>
+
+<h2>Avant d'envoyer : vérifier le consentement</h2>
+<p>Un fichier Excel mélange souvent des clients fidèles, des prospects d'un salon et des numéros récupérés il y a trois ans. N'écrivez qu'à ceux qui ont accepté de recevoir vos messages, gardez une trace de cet accord et retirez immédiatement ceux qui demandent à ne plus rien recevoir. C'est ce que demande la loi 09-08, et c'est aussi ce qui protège votre numéro : des messages envoyés à des inconnus sont vite signalés, et trop de signalements font bloquer un numéro.</p>
+
+<h2>Le faire avec Manteo</h2>
+<p>Manteo importe vos contacts depuis Excel, sans saisie et sans les enregistrer dans votre téléphone, puis envoie vos rappels et vos offres avec l'API officielle de WhatsApp. Nous préparons et faisons valider vos premiers <a href="{{blog}}modele-message-whatsapp-valide-meta/">modèles de message</a> avec vous, et les clients qui répondent STOP ne reçoivent plus vos promotions. Vous pouvez <a href="{{signup}}">créer un compte</a> et essayer 14 jours gratuitement, puis consulter les <a href="{{root}}#tarifs">tarifs</a>.</p>

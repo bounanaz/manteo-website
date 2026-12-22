@@ -1,0 +1,81 @@
+---json
+{
+  "slug": "whatsapp-message-template-meta-approval",
+  "title": "How to create a WhatsApp message template Meta will approve",
+  "metaTitle": "WhatsApp Message Templates Meta Will Approve: Rules and Examples · Manteo",
+  "description": "The rules Meta checks when it reviews a WhatsApp template, how to pick utility or marketing, the mistakes that get templates rejected, and eight South African examples you can copy.",
+  "date": "2026-12-23",
+  "about": "Creating WhatsApp Business message templates that pass Meta's review, for South African businesses",
+  "answer": "<p>On the WhatsApp Business API, any message you send first, or more than 24 hours after a customer last wrote to you, has to use a template Meta has approved. A template passes when its name uses only lowercase letters, numbers and underscores, it's in the right category (utility for reminders and updates with no promotion at all, marketing for everything else), its variables are numbered in order like {{1}} and {{2}} and don't sit at the very start or end of the message, each variable has a sample value, and there's enough text around the variables for Meta to see what the message is about. Meta says it decides within 24 hours. The examples in this article follow those rules and can be adapted as they are.</p>",
+  "faq": [
+    {"q": "How long does template approval take?", "a": "Meta says approval decisions can take up to 24 hours. If a template is rejected, you can edit it and submit it again, or appeal with sample values added, and Meta decides appeals within 24 hours too."},
+    {"q": "Can I write templates in Afrikaans or isiZulu?", "a": "Yes. Meta's list of template languages includes Afrikaans, Zulu and English (South Africa). Each language is a separate template under the same name, and Meta doesn't translate for you, so write and submit each version yourself."},
+    {"q": "Why was my reminder moved to marketing?", "a": "Usually because it contains something promotional, even a small line like a discount code or a link to your specials. Meta classes any template that mixes a service message with a promotion as marketing. Take the promotional part out and submit a new utility template."},
+    {"q": "How many templates can I create?", "a": "Meta allows 100 new templates per WhatsApp Business account per hour. An account whose business portfolio isn't verified can hold up to 250 templates. Once the business is verified and a number has an approved display name, the limit goes up to 6,000."},
+    {"q": "Can I edit a template that's already approved?", "a": "Yes, but every edit goes back through Meta's review. For a small fix that's usually quick. For a bigger change, creating a new template is often simpler."}
+  ],
+  "related": ["send-bulk-whatsapp-messages-south-africa", "whatsapp-business-api-cost-south-africa", "popia-whatsapp-marketing-south-africa"]
+}
+---
+<p>The WhatsApp Business API doesn't let you message a customer freely whenever you like. If they haven't written to you in the last 24 hours, or you're the one starting the conversation, you need a template: a set message with placeholders for things like the customer's name or appointment time, which Meta reviews before you can send it. A well-written template gets approved and goes out at the right price. A badly written one gets rejected, or moved into a more expensive category. Here are the rules that matter and eight examples to adapt.</p>
+
+<h2>What a template is, and when you need one</h2>
+<p>When a customer messages you, a 24-hour window opens and you can reply however you like. Outside that window, the API only sends approved templates. That covers reminders sent the day before, campaigns to your customer list, quote follow-ups, payment reminders and order confirmations.</p>
+<p>A template has up to four parts:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Part</th><th>What it's for</th><th>Limit</th></tr></thead>
+<tbody>
+<tr><td>Header (optional)</td><td>A short title, or an image, video or PDF document</td><td>60 characters for a text header</td></tr>
+<tr><td>Body</td><td>The message itself, with its variables</td><td>1,024 characters</td></tr>
+<tr><td>Footer (optional)</td><td>A short line, for example how to opt out</td><td>60 characters</td></tr>
+<tr><td>Buttons (optional)</td><td>Quick replies like Confirm, a link to your site, or a call button</td><td>10 in total, labels up to 25 characters</td></tr>
+</tbody></table></div>
+<p>Within those 10 buttons you can have up to two website links and one phone number. If a template has more than three buttons, WhatsApp shows two and puts the rest behind "See all options", and templates with four or more buttons can't be viewed on WhatsApp's desktop apps. For a reminder, two buttons is plenty.</p>
+
+<h2>Choose the right category</h2>
+<p>Meta puts every template in one of three categories, and the category sets what you pay per message. To a South African number, a marketing message costs about four times as much as a utility message, so this choice matters (the rates are in our article on <a href="{{blog}}whatsapp-business-api-cost-south-africa/">what the API costs in South Africa</a>).</p>
+<ul>
+<li><strong>Utility</strong>: a message about something the customer arranged or asked for, such as a booking, an order or an account, with no promotional or persuasive intent. Reminders, confirmations, delivery updates, invoices.</li>
+<li><strong>Marketing</strong>: anything meant to sell, re-engage or build awareness. Specials, new arrivals, invitations, loyalty offers. Templates that mix content, or whose purpose isn't clear, also land here.</li>
+<li><strong>Authentication</strong>: one-time passwords for logging in, with wording set by Meta.</li>
+</ul>
+<p>The most common trap is adding an offer to a useful message. "Your order is on its way. Use SAVE10 on your next order" is marketing, and Meta will treat it that way. When Meta decides a utility template should be marketing, it normally gives one day's notice before switching it. Businesses that have already had a misuse warning get no notice, and repeated misuse can lead to a 7-day block on new utility templates. You can ask for a review in WhatsApp Manager within 60 days, but the simplest fix is to keep service messages purely informational. That also keeps them clear of POPIA's direct marketing rules, as our <a href="{{blog}}popia-whatsapp-marketing-south-africa/">POPIA guide</a> explains.</p>
+
+<h2>The rules that get a template approved</h2>
+<ol>
+<li>Name it in lowercase with only letters, numbers and underscores: <em>appointment_reminder_day_before</em>, not "Appointment Reminder".</li>
+<li>Number variables in order inside double curly braces: {{1}}, {{2}}, {{3}}. No gaps ({{1}} then {{3}}), no symbols such as #, $ or % inside the braces.</li>
+<li>Don't start or end the body with a variable. "{{1}}, your appointment is…" is rejected. "Hi {{1}}, your appointment is…" passes.</li>
+<li>Keep enough words around the variables. A short message with four variables gets rejected because Meta can't tell what it will actually say. Cut variables or add text.</li>
+<li>Give a realistic sample for each variable when you submit ("Thandi", "Thursday 8 January at 10:30"). Meta reviews templates with those samples, and appeals need them.</li>
+<li>Never ask for a full card number, bank account number or ID number, or for a document that contains one. Partial identifiers, such as the last four digits, are allowed.</li>
+<li>No threats or public shaming. "Pay within 48 hours or we'll hand you over for legal action" is rejected. A polite reminder with a due date passes.</li>
+<li>Don't submit the same wording twice under different names. A template whose body and footer match an existing one is rejected, and the notice tells you which template it duplicates.</li>
+</ol>
+<p>If you'd rather not track numbers, Meta also accepts named variables in lowercase with underscores, such as {{first_name}}. Many platforms handle this for you either way.</p>
+
+<h2>Eight examples you can copy</h2>
+<p>Swap in your business name and adjust the tone. Variables are in braces. Remember to give Meta a sample for each.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Use and category</th><th>Body text</th><th>Buttons</th></tr></thead>
+<tbody>
+<tr><td>Appointment reminder (utility)</td><td>Hi {{1}}, this is a reminder of your appointment at Umhlanga Dental on {{2}}. Please confirm that you're coming, or let us know if you need to move it.</td><td>Confirm · Reschedule</td></tr>
+<tr><td>Order confirmation (utility)</td><td>Hi {{1}}, thanks for your order {{2}} for R{{3}}. We're packing it now and will send you tracking details as soon as it's with the courier.</td><td>None</td></tr>
+<tr><td>Ready for collection (utility)</td><td>Hi {{1}}, your order {{2}} is ready to collect from our Sandton store. Bring your order number with you, and we're open until {{3}} today.</td><td>None</td></tr>
+<tr><td>Invoice reminder (utility)</td><td>Hi {{1}}, invoice {{2}} for R{{3}} is due on {{4}}. If you've already paid, please ignore this message. For any questions, just reply here.</td><td>View invoice (link)</td></tr>
+<tr><td>Quote follow-up (marketing)</td><td>Hi {{1}}, we sent you a quote for {{2}} last week. Do you have any questions, or would you like us to adjust it? We're happy to talk it through.</td><td>I have a question · Not interested</td></tr>
+<tr><td>Special (marketing)</td><td>Hi {{1}}, this week at Studio Lerato in Pretoria, colour treatments are 20% off until {{2}}. Reply to this message to book your slot.</td><td>Book now · Stop messages</td></tr>
+<tr><td>New stock (marketing)</td><td>Hi {{1}}, our summer range has just landed at the Cape Town store. Have a look online or pop in, and we'll hold your size if you ask.</td><td>See the range · Stop messages</td></tr>
+<tr><td>Lapsed client (marketing)</td><td>Hi {{1}}, we haven't seen you at the gym in a while. Your trainer would like to offer you a free comeback session this week. Would you like to book a time?</td><td>Yes please · Stop messages</td></tr>
+</tbody></table></div>
+<p>Two details are worth noticing. The utility examples contain no offer at all, so they stay utility. And every marketing example has a button to stop messages. Meta doesn't require it, but POPIA expects every marketing message to give people a free way to opt out, and it's also the easiest way to protect your number from being reported. Our <a href="{{blog}}send-bulk-whatsapp-messages-south-africa/">guide to sending bulk WhatsApp messages</a> covers the rest.</p>
+
+<h2>Submit it and keep track</h2>
+<ol>
+<li>Create the template in your WhatsApp platform or in Meta's WhatsApp Manager: name, category, language, then each part of the message.</li>
+<li>Add a sample for every variable, and a sample image if the header is an image.</li>
+<li>Submit. The status shows as pending, then active or rejected. Meta tells you by email and in WhatsApp Manager.</li>
+<li>If it's rejected, read the reason, fix the wording and submit again. If you think Meta got it wrong, appeal with your samples attached.</li>
+<li>Before sending to your whole list, test the template on your own number to check how the variables and buttons look.</li>
+</ol>
+<p>Manteo sends your campaigns and reminders on WhatsApp's official API, so every send uses a Meta-approved template, and we draft and get your first templates approved with you. Customers who reply STOP stop getting your promotions automatically. You can <a href="{{signup}}">create an account</a> and try it free for 14 days, then have a look at <a href="{{root}}#tarifs">pricing</a>. If you're still deciding between the app and the API, read <a href="{{blog}}whatsapp-business-app-vs-api-south-africa/">WhatsApp Business app vs API</a>.</p>

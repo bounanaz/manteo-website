@@ -1,0 +1,64 @@
+---json
+{
+  "slug": "gerer-stop-desinscriptions-whatsapp",
+  "title": "Gérer les STOP et les désinscriptions sur WhatsApp",
+  "metaTitle": "STOP et désinscriptions WhatsApp : la bonne méthode au Maroc · Manteo",
+  "description": "Comment proposer la désinscription dans vos messages WhatsApp, traiter chaque STOP, tenir une liste d'exclusion et respecter la loi 09-08, avec des exemples de formulations pour une entreprise marocaine.",
+  "date": "2026-12-26",
+  "about": "Gérer les demandes STOP et les désinscriptions des campagnes WhatsApp d'une entreprise au Maroc",
+  "answer": "<p>Chaque message promotionnel WhatsApp doit indiquer au client comment ne plus en recevoir, par exemple « Répondez STOP pour ne plus recevoir nos offres » ou un bouton de désinscription. Dès qu'un client répond STOP, ou demande d'arrêter avec d'autres mots, retirez son numéro de toutes vos campagnes marketing et gardez-le sur une liste d'exclusion pour qu'il ne revienne pas au prochain import. Au Maroc, la loi 09-08 donne à chacun le droit de s'opposer gratuitement à la prospection, et WhatsApp permet aussi au client de couper vos offres depuis l'application. Un client qui ne peut pas se désinscrire finit par vous bloquer ou vous signaler, ce qui met votre numéro en danger.</p>",
+  "faq": [
+    {"q": "Est-ce que je dois écrire « STOP » dans chaque message ?", "a": "Dans chaque message promotionnel, oui, sous une forme ou une autre : une phrase avec STOP ou un bouton de désinscription. Pour un rappel de rendez-vous ou une confirmation de commande sans offre, ce n'est pas nécessaire, car ce ne sont pas des messages de prospection."},
+    {"q": "Un client qui a répondu STOP peut-il encore recevoir ses rappels ?", "a": "Oui, si sa demande portait sur vos offres. Le STOP coupe la prospection, pas le service qu'il a demandé. En cas de doute, demandez-lui en une phrase s'il veut garder les rappels, et respectez sa réponse."},
+    {"q": "Que se passe-t-il si un client coupe mes offres depuis WhatsApp ?", "a": "WhatsApp permet à l'utilisateur d'arrêter les messages marketing d'une entreprise dans ses réglages. Ensuite, vos envois marketing vers ce numéro ne sont plus distribués et l'API renvoie une erreur indiquant que le destinataire a choisi de ne plus recevoir vos messages marketing. Retirez-le de vos listes pour garder des statistiques propres."},
+    {"q": "Combien de temps garder un numéro sur la liste d'exclusion ?", "a": "Tant que vous faites des campagnes. Ne gardez que le numéro et la date de la demande, rien de plus. Si le client vous recontacte plus tard et accepte à nouveau de recevoir vos offres, notez ce nouvel accord avec sa date."},
+    {"q": "Que risque une entreprise qui ignore une opposition ?", "a": "La loi 09-08 prévoit des sanctions pour un traitement poursuivi malgré l'opposition de la personne, et la CNDP peut recevoir les plaintes. Côté WhatsApp, les blocages et signalements font baisser la qualité de votre numéro, ce qui peut limiter vos envois."}
+  ],
+  "related": ["envoyer-message-whatsapp-en-masse-maroc", "modele-message-whatsapp-valide-meta", "whatsapp-business-ou-api-maroc"]
+}
+---
+<p>Envoyer une promotion à vos clients sur WhatsApp, c'est rapide. Gérer ceux qui n'en veulent plus, c'est ce qui décide si votre numéro tient dans la durée. Un client qui ne trouve pas comment se désinscrire n'écrit pas toujours STOP : il bloque le numéro ou le signale comme spam, et WhatsApp en tient compte. Voici comment proposer la désinscription, traiter chaque demande et rester dans les règles au Maroc.</p>
+
+<h2>Pourquoi les désinscriptions protègent votre numéro</h2>
+<p>WhatsApp suit la façon dont vos clients réagissent à vos messages. Les blocages et les signalements font baisser la note de qualité de votre numéro, et un numéro mal noté peut voir ses envois limités, voire suspendus. Donner une sortie simple à ceux qui ne veulent plus de vos offres coûte un contact, mais évite un blocage. Sur une liste de clients, c'est presque toujours le meilleur échange.</p>
+<p>WhatsApp donne aussi au client ses propres moyens d'arrêter vos offres : dans l'application, il peut couper les messages marketing d'une entreprise. Une fois ce choix fait, vos promotions ne lui sont plus distribuées, même si vous les envoyez. Autant gérer la désinscription vous-même, proprement, avant que le client ne le fasse à votre place.</p>
+
+<h2>Ce que dit la loi 09-08</h2>
+<p>La loi 09-08 sur la protection des données personnelles encadre la prospection par voie électronique. Selon la fiche de la CNDP sur la prospection, vous pouvez envoyer des messages publicitaires à une personne qui a donné son accord au préalable, ou à un client dont vous avez obtenu les coordonnées lors d'une vente de produits ou services similaires. Dans tous les cas, la personne doit pouvoir s'opposer gratuitement à la prospection, par un moyen simple : un numéro, une adresse email ou un lien de désinscription. Sur WhatsApp, répondre STOP ou toucher un bouton remplit ce rôle.</p>
+<p>La même fiche rappelle que le traitement doit être déclaré à la CNDP, et que la loi prévoit des sanctions quand une entreprise continue malgré l'opposition d'une personne. Notre article sur <a href="{{blog}}envoyer-message-whatsapp-en-masse-maroc/">l'envoi de messages WhatsApp en masse au Maroc</a> détaille la partie consentement.</p>
+
+<h2>Comment proposer la désinscription dans vos messages</h2>
+<p>Deux façons de faire, que vous pouvez combiner.</p>
+<ul>
+<li><strong>Une phrase en fin de message.</strong> Courte et claire, dans la langue du message. Par exemple : « Répondez STOP pour ne plus recevoir nos offres. » En darija : « Ila ma bghitich tweslek l3oroud, sift STOP. »</li>
+<li><strong>Un bouton de réponse rapide.</strong> Avec l'API WhatsApp Business, un modèle marketing peut contenir un bouton de désinscription. Le client le touche au lieu de taper un mot, et vous recevez sa réponse comme un message normal.</li>
+</ul>
+<p>Placez la sortie à la fin, après l'offre, et ne la cachez pas. Un modèle de promotion qui donne une sortie claire a plus de chances d'être bien reçu, et vos chiffres de lecture restent honnêtes. Pour écrire le reste du message, voyez <a href="{{blog}}modele-message-whatsapp-valide-meta/">nos exemples de modèles validés par Meta</a>.</p>
+
+<h2>Traiter chaque demande, étape par étape</h2>
+<ol>
+<li><strong>Repérez toutes les formes de refus.</strong> STOP, stop, Arrêt, « ne m'envoyez plus rien », « safi », « ma bghitch » : un client marocain ne répond pas toujours avec le mot prévu. Lisez les réponses à chaque campagne, ou utilisez un outil qui reconnaît ces variantes.</li>
+<li><strong>Retirez le numéro de toutes les campagnes marketing</strong>, pas seulement de la liste qui a servi ce jour-là.</li>
+<li><strong>Ajoutez-le à une liste d'exclusion</strong> avec la date de la demande. C'est elle qui empêche le numéro de revenir quand vous importez un nouveau fichier Excel ou une nouvelle liste de clients.</li>
+<li><strong>Confirmez en une phrase</strong>, sans relancer : « C'est noté, vous ne recevrez plus nos offres. » Pas de « vous êtes sûr ? », pas de dernière promotion.</li>
+<li><strong>Gardez le service.</strong> Si le client prend rendez-vous ou commande, il peut toujours recevoir ses rappels et confirmations, qui ne sont pas de la prospection.</li>
+<li><strong>Agissez vite.</strong> Une demande faite le soir ne doit pas être suivie d'une promotion le lendemain matin.</li>
+</ol>
+
+<h2>Trois cas fréquents au Maroc</h2>
+<p><strong>Un salon de coiffure à Casablanca</strong> envoie une offre pour l'Aïd. Une cliente répond « safi merci ». Ce n'est pas le mot STOP, mais c'est un refus clair : elle sort des campagnes et reste dans les rappels de rendez-vous.</p>
+<p><strong>Une boutique en ligne à Marrakech</strong> importe chaque mois la liste de ses acheteurs. Sans liste d'exclusion, un client désinscrit en octobre revient dans la campagne de novembre. Avec elle, l'import ignore automatiquement les numéros déjà désinscrits.</p>
+<p><strong>Une école privée à Rabat</strong> envoie à la fois des informations aux parents et des offres de stages d'été. Un parent qui coupe les offres doit continuer à recevoir les messages sur la scolarité de son enfant. D'où l'intérêt de séparer les deux types de messages dès le départ.</p>
+
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li>Demander au client d'envoyer un email ou d'appeler pour se désinscrire, alors qu'il est sur WhatsApp.</li>
+<li>Ne retirer le numéro que d'une liste et l'oublier dans les autres.</li>
+<li>Recharger un ancien fichier qui contient des clients désinscrits.</li>
+<li>Glisser une offre dans un rappel ou une confirmation pour toucher les clients désinscrits.</li>
+<li>Répondre au STOP par une dernière promotion.</li>
+</ul>
+
+<h2>Comment Manteo s'en occupe</h2>
+<p>Manteo utilise l'API officielle de WhatsApp. Quand un client répond STOP à une offre, il ne reçoit plus rien de vos campagnes, sans que vous ayez à trier les réponses à la main. Les rappels et confirmations restent des messages à part, sans offre. Vous importez vos contacts depuis Excel, et Yasmine, l'assistante IA, répond à vos clients 24h/24, en français, en darija et en anglais.</p>
+<p>Pas sûr d'avoir besoin de l'API ? Lisez <a href="{{blog}}whatsapp-business-ou-api-maroc/">WhatsApp Business ou API</a>. Pour essayer, <a href="{{signup}}">créez un compte Manteo</a> avec 14 jours d'essai gratuit, ou consultez les <a href="{{root}}#tarifs">tarifs</a>.</p>

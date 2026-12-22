@@ -20,6 +20,7 @@ Key facts:
 
 ## Articles en français (Maroc)
 
+- [Pourquoi mon numéro WhatsApp Business a été bloqué, et comment l'éviter](https://manteo.io/blog/numero-whatsapp-business-bloque/): Les vraies raisons pour lesquelles WhatsApp bloque un numéro professionnel, ce que veulent dire les sanctions de Meta, comment faire un recours et les règles à suivre pour que cela n'arrive pas.
 - [Créer un modèle de message WhatsApp validé par Meta (exemples prêts à copier)](https://manteo.io/blog/modele-message-whatsapp-valide-meta/): Les règles de Meta pour faire valider un modèle WhatsApp du premier coup, la bonne catégorie, les erreurs qui font refuser un modèle et huit exemples prêts à copier pour une entreprise marocaine.
 - [Combien coûte l'API WhatsApp Business au Maroc ? Les tarifs Meta par message](https://manteo.io/blog/cout-api-whatsapp-business-maroc/): Ce que Meta facture pour chaque message WhatsApp vers un numéro marocain depuis octobre 2026, ce qui reste gratuit, et trois exemples de budget mensuel pour une PME.
 - [WhatsApp Business ou API WhatsApp Business : laquelle choisir au Maroc ?](https://manteo.io/blog/whatsapp-business-ou-api-maroc/): Application gratuite ou API officielle : ce que chacune permet, ce qu'elle coûte et à partir de quand une entreprise marocaine a intérêt à passer à l'API.
@@ -28,6 +29,7 @@ Key facts:
 
 ## Articles in English (South Africa)
 
+- [How to get customer opt-in for WhatsApp messages (POPIA friendly)](https://manteo.io/en/blog/whatsapp-opt-in-south-africa/): Six practical ways for South African businesses to collect WhatsApp opt-in that meets Meta's rules and POPIA, with wording you can copy and what to record for each customer.
 - [POPIA and WhatsApp marketing: what you can and can't send](https://manteo.io/en/blog/popia-whatsapp-marketing-south-africa/): What POPIA section 69 and the 2026 Opt-Out Registry rules mean for WhatsApp specials, reminders and follow-ups, with a checklist for South African small businesses.
 - [How much does the WhatsApp Business API cost in South Africa?](https://manteo.io/en/blog/whatsapp-business-api-cost-south-africa/): What Meta charges per WhatsApp message to a South African number since October 2026, what is still free, and three monthly budgets for a small business.
 - [WhatsApp Business app vs WhatsApp Business API: which one does a South African business need?](https://manteo.io/en/blog/whatsapp-business-app-vs-api-south-africa/): The free WhatsApp Business app or the official API: what each can do, what each costs in South Africa, and the signs it's time to move to the API.

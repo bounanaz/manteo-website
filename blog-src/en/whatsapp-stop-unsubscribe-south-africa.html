@@ -1,0 +1,71 @@
+---json
+{
+  "slug": "whatsapp-stop-unsubscribe-south-africa",
+  "title": "How to handle STOP and unsubscribes on WhatsApp",
+  "metaTitle": "Handling STOP and unsubscribes on WhatsApp in South Africa · Manteo",
+  "description": "How to offer a way out in every WhatsApp promo, what POPIA and the CPA require, how WhatsApp's own stop setting works, and a simple process to honour every STOP and keep a suppression list.",
+  "date": "2026-12-27",
+  "about": "Handling STOP replies, opt-out buttons and unsubscribes on WhatsApp for South African businesses",
+  "answer": "<p>Every WhatsApp marketing message you send in South Africa should name your business and give a free way to stop, such as \"Reply STOP to opt out\" or an opt-out button. POPIA section 69 requires that chance in each message. When someone opts out by any route (a STOP reply, the button, a call or WhatsApp's own setting to stop marketing messages), remove them from marketing straight away, keep their number on a suppression list that every import is checked against, and keep sending only the service messages they still expect, such as order updates. Customers can also stop your marketing inside WhatsApp itself, and Meta then refuses to deliver your marketing templates to them.</p>",
+  "faq": [
+    {"q": "Do I have to accept \"stop\" written in lowercase or in another language?", "a": "Treat any clear request as an opt-out: \"stop\", \"unsubscribe\", \"please remove me\", or the same in Afrikaans or isiZulu. POPIA asks you to honour the request, not a keyword. A keyword is just the easiest way for your system to catch most of them automatically, so have someone check replies that don't match it."},
+    {"q": "Can I still send order updates to someone who replied STOP?", "a": "Usually yes, if they stopped your marketing and the message is a genuine service message about something they bought or booked, with no offer in it. If they ask you to stop all messages, respect that too and use another channel for anything essential."},
+    {"q": "What happens if I send a marketing template to someone who stopped in WhatsApp?", "a": "Meta won't deliver it. The API returns error 131050, which says the recipient has chosen to stop receiving marketing messages, and Meta advises not to retry. Platforms can listen for Meta's user preferences notification to learn when a customer stops or resumes."},
+    {"q": "Can I send one last message asking them to stay?", "a": "No. A confirmation that you've removed them is fine, but a message trying to win them back is more marketing after they said no. Keep the confirmation short and offer-free."},
+    {"q": "How long should I keep the suppression list?", "a": "For as long as you market to that contact base. If you delete an opted-out number, it can come back with the next import from your till or online store and get messaged again. Keep only what you need: the number, the date and how they opted out."}
+  ],
+  "related": ["popia-whatsapp-marketing-south-africa", "whatsapp-opt-in-south-africa", "whatsapp-message-template-meta-approval"]
+}
+---
+<p>An opt-out costs you one contact. Ignoring it can cost you your WhatsApp number and a complaint to the Information Regulator. South African customers now have several ways to say "no more", and a business that sends campaigns needs a simple routine that catches all of them. Here is what to put in each message, what the law asks, and the process that keeps your list clean. This is a practical summary for small businesses, not legal advice.</p>
+
+<h2>Why it matters</h2>
+<ul>
+<li>POPIA. Section 69 requires every direct marketing message to include details where the person can ask you to stop, at no cost. Marketing to someone who objected is no longer lawful.</li>
+<li>The Consumer Protection Act. The 2026 regulations added a national Opt-Out Registry run by the National Consumer Commission. Our <a href="{{blog}}popia-whatsapp-marketing-south-africa/">POPIA and WhatsApp marketing guide</a> explains how the two laws fit together.</li>
+<li>Your number. People who can't find a way out tap block or report instead. Blocks and reports lower your quality rating with Meta, which can limit or ban the number.</li>
+</ul>
+
+<h2>Give a way out in every marketing message</h2>
+<p>There are two common ways to do it, and you can use both.</p>
+<h3>1. A STOP line in the text</h3>
+<p>Add one plain line at the end of each promo template. Keep it short and use words people already know.</p>
+<figure class="msg"><div class="bubble">Hi {{name}}, our colour special is on until Saturday: 20% off all colour treatments at our Rosebank salon. Book your slot by replying to this message.<br><br>Reply STOP to opt out of our specials.<span class="msg-btns"><span>Stop promotions</span></span></div><figcaption>Marketing template with a STOP line and an opt-out button</figcaption></figure>
+<h3>2. An opt-out button</h3>
+<p>When you create a marketing template, Meta lets you add a quick-reply button for opting out of marketing. One tap sends the reply, which is easier than typing for most customers. The button doesn't remove anyone by itself: your system still has to record the tap and take the number off your marketing list.</p>
+<p>Service messages such as reminders and order updates don't need the STOP line, as long as they contain no offer.</p>
+
+<h2>All the ways a customer can say stop</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Route</th><th>What you see</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>STOP reply</td><td>A message such as "STOP" or "stop"</td><td>Catch it automatically and suppress the number</td></tr>
+<tr><td>Opt-out button</td><td>A button reply in the chat</td><td>Same as a STOP reply</td></tr>
+<tr><td>Plain words</td><td>"Please remove me", "no more messages"</td><td>Have someone read replies that don't match a keyword</td></tr>
+<tr><td>WhatsApp's own setting</td><td>Nothing in the chat; your marketing templates stop being delivered</td><td>Record it from Meta's notification or the delivery error</td></tr>
+<tr><td>Phone, email or in store</td><td>A request outside WhatsApp</td><td>Add the number to the same suppression list by hand</td></tr>
+</tbody></table></div>
+<p>The fourth route is newer. WhatsApp lets people stop or resume marketing messages from a business inside the app. When they do, Meta sends your platform a user preferences notification, and any marketing template you send them fails with error 131050, "this recipient has chosen to stop receiving marketing messages". Meta advises not to retry. Treat it as an opt-out in your own records too, so the number doesn't sit in your next campaign and inflate your costs and failure rate.</p>
+
+<h2>A simple process for every opt-out</h2>
+<ol>
+<li>Suppress the number at once. Don't wait for the end of the week: the next scheduled campaign may already include them.</li>
+<li>Record it. Keep the number, the date and the route (reply, button, WhatsApp setting, phone call).</li>
+<li>Check every import. Before each campaign, remove all suppressed numbers from the list, including numbers that come back from your till, online store or a new spreadsheet. Our guide on <a href="{{blog}}import-contacts-excel-google-sheets-whatsapp/">importing contacts from Excel</a> covers preparing the list.</li>
+<li>Confirm once, briefly. A reply such as "Done, you won't get our specials any more" is fine. No offer, no "are you sure".</li>
+<li>Keep service messages separate. A customer who stopped your specials still expects their delivery update, so keep offers out of those messages.</li>
+<li>Let them come back. If a customer later asks to receive specials again, record the new opt-in with its date.</li>
+</ol>
+
+<h2>Mistakes that cause trouble</h2>
+<ul>
+<li>Deleting opted-out numbers instead of suppressing them, so they return with the next import.</li>
+<li>Only catching "STOP" in capitals and missing "stop pls" or "remove me".</li>
+<li>Hiding the opt-out line under a long block of text, or leaving it out of "short" promos.</li>
+<li>Moving an opted-out customer to SMS or email marketing instead. An objection covers your marketing, not just one channel.</li>
+<li>Sharing one contact list between branches or partner businesses without carrying the suppression list with it.</li>
+</ul>
+
+<h2>How Manteo helps</h2>
+<p>Manteo uses Meta's official WhatsApp API, so every campaign goes out with templates Meta has approved, and customers who reply STOP stop receiving your specials. Reminders and order updates can run as their own utility messages, without offers mixed in. Yasmine, the AI assistant, answers customers who message you 24/7, inside the conversation they started.</p>
+<p>Planning your first campaign? Start with our <a href="{{blog}}send-bulk-whatsapp-messages-south-africa/">guide to sending bulk WhatsApp messages</a>. To try it, <a href="{{signup}}">create a Manteo account</a> for a 14-day free trial, or see <a href="{{root}}#tarifs">pricing</a>.</p>

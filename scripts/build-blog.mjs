@@ -51,6 +51,10 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const stripTags = s => s.replace(/<[^>]+>/g, ' ');
 const fmtDate = (d, lang) => new Date(d + 'T12:00:00Z').toLocaleDateString(L[lang].dateFmt, { day: 'numeric', month: 'long', year: 'numeric' });
 const rel = depth => '../'.repeat(depth); // path from a page back to site root
+// Posts dated after today (Casablanca time) are scheduled: they are left out of every page, list, feed and sitemap
+// until their day. BUILD_DATE=YYYY-MM-DD overrides today, to preview a later day locally.
+const TODAY = process.env.BUILD_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Casablanca', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const scheduled = { fr: [], en: [] };
 const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
 function readPosts(lang) {
@@ -64,6 +68,8 @@ function readPosts(lang) {
     for (const k of ['slug', 'title', 'metaTitle', 'description', 'answer', 'date']) if (!fm[k]) throw new Error(`${lang}/${f}: missing ${k}`);
     if (/\u2014/.test(raw)) throw new Error(`${lang}/${f}: contains an em dash`);
     if (fm.draft) return null;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(fm.date)) throw new Error(`${lang}/${f}: date must be YYYY-MM-DD`);
+    if (fm.date > TODAY) { scheduled[lang].push(`${fm.date} ${fm.slug}`); return null; }
     const words = stripTags(m[2] + ' ' + fm.answer).split(/\s+/).filter(Boolean).length;
     return { ...fm, lang, body: m[2].trim(), words, minutes: Math.max(2, Math.round(words / 220)), url: `${SITE}/${L[lang].base}${fm.slug}/` };
   }).filter(Boolean).sort((a, b) => (b.date + b.slug).localeCompare(a.date + a.slug));
@@ -196,7 +202,10 @@ function articlePage(p, posts) {
   ];
   if (p.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a).replace(/\s+/g, ' ').trim() } })) });
   const extra = `<meta property="article:published_time" content="${p.date}">\n<meta property="article:modified_time" content="${p.updated || p.date}">\n${schema.map(jsonld).join('\n')}\n`;
-  const body = p.body.replaceAll('{{root}}', r).replaceAll('{{signup}}', SIGNUP).replaceAll('{{blog}}', r + t.base);
+  // A link to a post that isn't published yet keeps its words but loses the link until that post goes live.
+  const live = new Set(posts.map(x => x.slug));
+  const unlinkFuture = html => html.replace(/<a href="\{\{blog\}\}([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, text) => live.has(slug) ? m : text);
+  const body = unlinkFuture(p.body).replaceAll('{{root}}', r).replaceAll('{{signup}}', SIGNUP).replaceAll('{{blog}}', r + t.base);
   const when = p.updated && p.updated !== p.date ? `${t.updated} ${fmtDate(p.updated, p.lang)}` : fmtDate(p.date, p.lang);
   return `${head({ lang: p.lang, title: p.metaTitle, desc: p.description, url: p.url, depth, type: 'article', extra })}
 <body>
@@ -283,4 +292,5 @@ for (const lang of ['fr', 'en']) {
 }
 writeFileSync(join(ROOT, 'sitemap.xml'), sitemap(all));
 writeFileSync(join(ROOT, 'llms.txt'), llms(all));
-console.log(`Built ${all.fr.length} French and ${all.en.length} English articles.`);
+console.log(`Built ${all.fr.length} French and ${all.en.length} English articles for ${TODAY}.`);
+for (const lang of ['fr', 'en']) if (scheduled[lang].length) console.log(`Scheduled (${lang}): ${scheduled[lang].sort().join(', ')}`);
