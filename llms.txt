@@ -20,6 +20,7 @@ Key facts:
 
 ## Articles en français (Maroc)
 
+- [Importer ses contacts Excel dans WhatsApp sans les enregistrer un par un](https://manteo.io/blog/importer-contacts-excel-whatsapp/): Comment passer une liste de clients Excel dans WhatsApp en quelques minutes : préparer les numéros au format +212, les importer avec Google Contacts sur Android ou iPhone, ou leur écrire sans les enregistrer.
 - [Pourquoi mon numéro WhatsApp Business a été bloqué, et comment l'éviter](https://manteo.io/blog/numero-whatsapp-business-bloque/): Les vraies raisons pour lesquelles WhatsApp bloque un numéro professionnel, ce que veulent dire les sanctions de Meta, comment faire un recours et les règles à suivre pour que cela n'arrive pas.
 - [Créer un modèle de message WhatsApp validé par Meta (exemples prêts à copier)](https://manteo.io/blog/modele-message-whatsapp-valide-meta/): Les règles de Meta pour faire valider un modèle WhatsApp du premier coup, la bonne catégorie, les erreurs qui font refuser un modèle et huit exemples prêts à copier pour une entreprise marocaine.
 - [Combien coûte l'API WhatsApp Business au Maroc ? Les tarifs Meta par message](https://manteo.io/blog/cout-api-whatsapp-business-maroc/): Ce que Meta facture pour chaque message WhatsApp vers un numéro marocain depuis octobre 2026, ce qui reste gratuit, et trois exemples de budget mensuel pour une PME.
@@ -29,6 +30,7 @@ Key facts:
 
 ## Articles in English (South Africa)
 
+- [How to create a WhatsApp message template Meta will approve](https://manteo.io/en/blog/whatsapp-message-template-meta-approval/): The rules Meta checks when it reviews a WhatsApp template, how to pick utility or marketing, the mistakes that get templates rejected, and eight South African examples you can copy.
 - [How to get customer opt-in for WhatsApp messages (POPIA friendly)](https://manteo.io/en/blog/whatsapp-opt-in-south-africa/): Six practical ways for South African businesses to collect WhatsApp opt-in that meets Meta's rules and POPIA, with wording you can copy and what to record for each customer.
 - [POPIA and WhatsApp marketing: what you can and can't send](https://manteo.io/en/blog/popia-whatsapp-marketing-south-africa/): What POPIA section 69 and the 2026 Opt-Out Registry rules mean for WhatsApp specials, reminders and follow-ups, with a checklist for South African small businesses.
 - [How much does the WhatsApp Business API cost in South Africa?](https://manteo.io/en/blog/whatsapp-business-api-cost-south-africa/): What Meta charges per WhatsApp message to a South African number since October 2026, what is still free, and three monthly budgets for a small business.
