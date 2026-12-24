@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Manteo</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141a2a;--muted:#6b7280;--line:#eceef2;--orange:#f67a31;--cream:#fff8f1}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);min-height:100vh;display:flex;flex-direction:column}
+header{padding:22px 28px}
+.logo{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.logo svg{width:28px;height:28px}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px 80px}
+.code{font-size:clamp(90px,18vw,160px);font-weight:800;line-height:1;letter-spacing:-4px;color:var(--orange)}
+h1{font-size:clamp(24px,4vw,34px);font-weight:800;margin:18px 0 10px}
+p{color:var(--muted);font-size:17px;max-width:460px;line-height:1.55}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.btn{padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.primary{background:var(--orange);color:#fff}
+.primary:hover{filter:brightness(.95)}
+.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.ghost:hover{border-color:#d5d8de}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/"><svg viewBox="0 0 32 32"><path d="M16 1l5 10 10 5-10 5-5 10-5-10L1 16l10-5z" fill="#f67a31"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>Manteo</a></header>
+<main>
+  <div class="code">404</div>
+  <h1 id="t">This page doesn't exist</h1>
+  <p id="d">The link may be wrong or the page may have moved. Check the address or go back home.</p>
+  <div class="btns">
+    <a class="btn primary" id="home" href="/">Back to home</a>
+    <a class="btn ghost" id="app" href="https://app.manteo.io">Log in</a>
+  </div>
+</main>
+<footer>© Manteo · MFP Solutions</footer>
+</body>
+</html>
