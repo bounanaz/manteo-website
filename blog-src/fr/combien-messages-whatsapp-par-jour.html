@@ -1,0 +1,77 @@
+---json
+{
+  "slug": "combien-messages-whatsapp-par-jour",
+  "title": "Combien de messages WhatsApp peut-on envoyer par jour ? Les paliers de Meta expliqués",
+  "metaTitle": "Limite de messages WhatsApp par jour : les paliers de Meta · Manteo",
+  "description": "Comment fonctionnent les limites d'envoi de l'API WhatsApp Business : les paliers de 250, 2 000, 10 000, 100 000 et illimité, ce qui compte, comment passer au palier suivant depuis le Maroc, et la limite par client sur les messages marketing.",
+  "date": "2026-12-24",
+  "about": "Les limites d'envoi quotidiennes de Meta sur l'API WhatsApp Business et comment une entreprise marocaine peut les augmenter",
+  "answer": "<p>Sur l'API WhatsApp Business, Meta limite le nombre de clients différents que vous pouvez contacter en premier sur 24 heures glissantes. Un nouveau portefeuille d'entreprise commence à 250 personnes par jour. Vérifier votre entreprise auprès de Meta, ou envoyer 2 000 messages modèles de bonne qualité à des clients différents en 30 jours, peut faire passer la limite à 2 000. Ensuite, Meta la monte seul à 10 000, 100 000 puis illimité, si vous utilisez au moins la moitié de votre limite sur 7 jours et que vos messages restent de bonne qualité. Les réponses aux clients qui vous ont écrit dans les dernières 24 heures ne comptent pas. À part, WhatsApp peut retenir les messages marketing destinés à un client qui en reçoit déjà beaucoup.</p>",
+  "faq": [
+    {"q": "La limite est-elle par numéro ou par entreprise ?", "a": "Par portefeuille d'entreprise, le compte Meta Business qui possède vos numéros WhatsApp. Tous les numéros du portefeuille partagent la même limite : ajouter un deuxième numéro ne double pas le nombre de clients que vous pouvez contacter."},
+    {"q": "Les réponses à mes clients comptent-elles ?", "a": "Non. La limite compte les clients différents que vous contactez en dehors d'une fenêtre de service client. Quand un client vous écrit, une fenêtre de 24 heures s'ouvre, et vos réponses dans cette fenêtre ne comptent pas."},
+    {"q": "Deux messages au même client comptent-ils deux fois ?", "a": "Non. La limite compte des clients uniques sur 24 heures glissantes. Un rappel puis une relance au même client dans cette période n'utilisent qu'une place."},
+    {"q": "Que veut dire l'erreur 131049 ?", "a": "WhatsApp n'a pas livré un message marketing à ce client à cause de la limite par utilisateur, qui dépend de l'intérêt de la personne pour les messages marketing. Meta conseille d'attendre au moins 24 heures avant de réessayer : des renvois trop rapides peuvent bloquer ce client jusqu'à 24 heures."},
+    {"q": "L'application WhatsApp Business gratuite a-t-elle ces paliers ?", "a": "Non, mais une liste de diffusion y est limitée à 256 contacts et ne touche que ceux qui ont enregistré votre numéro. Pour envoyer plus, lisez notre article WhatsApp Business ou API."},
+    {"q": "Où voir ma limite actuelle ?", "a": "Dans WhatsApp Manager, dans le panneau des limites d'envoi (Messaging limits) des outils du compte. Votre prestataire WhatsApp peut aussi la lire par l'API."}
+  ],
+  "related": ["envoyer-message-whatsapp-en-masse-maroc", "obtenir-consentement-clients-whatsapp", "whatsapp-business-ou-api-maroc"]
+}
+---
+<p>Vous avez une liste de 5 000 clients, votre promo de fin d'année est prête, vous lancez l'envoi, et la campagne s'arrête à 250. Ce n'est pas une panne. C'est la limite d'envoi de Meta, et toute entreprise sur l'API WhatsApp Business en a une. Elle empêche un nouveau compte d'inonder des inconnus de messages, et elle grandit à mesure que vous montrez que vos clients veulent vous lire. Voici comment elle fonctionne et comment la faire monter, d'après la documentation de Meta telle qu'elle est aujourd'hui.</p>
+
+<h2>Les cinq paliers</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Palier</th><th>Clients différents par 24 heures glissantes</th><th>Comment y arriver</th></tr></thead>
+<tbody>
+<tr><td>Départ</td><td>250</td><td>Tout nouveau portefeuille d'entreprise</td></tr>
+<tr><td>Palier 2</td><td>2 000</td><td>Vérification de l'entreprise, vérification par votre prestataire, ou 2 000 messages modèles de bonne qualité à des clients différents en 30 jours</td></tr>
+<tr><td>Palier 3</td><td>10 000</td><td>Automatique, selon l'usage et la qualité</td></tr>
+<tr><td>Palier 4</td><td>100 000</td><td>Automatique, selon l'usage et la qualité</td></tr>
+<tr><td>Illimité</td><td>Pas de plafond</td><td>Automatique, selon l'usage et la qualité</td></tr>
+</tbody></table></div>
+<p>La limite s'applique à votre portefeuille d'entreprise dans Meta Business Manager, pas à chaque numéro. Tous vos numéros partagent la même enveloppe : un seul numéro peut donc l'utiliser en entier.</p>
+
+<h2>Ce qui compte et ce qui ne compte pas</h2>
+<ul>
+<li><strong>Compte :</strong> chaque client différent que vous contactez en dehors d'une fenêtre de service client, en pratique avec un message modèle (promo, rappel, suivi de commande).</li>
+<li><strong>Ne compte pas :</strong> vos réponses aux clients qui vous ont écrit dans les dernières 24 heures. Leur message ouvre une fenêtre de service client, et ce que vous envoyez dedans reste hors limite.</li>
+<li><strong>Compte une seule fois :</strong> un client contacté trois fois en 24 heures n'utilise qu'une place.</li>
+</ul>
+<p>Les 24 heures sont glissantes. Si vous avez envoyé à 250 personnes lundi à 10 h, vous pouvez en contacter 250 nouvelles mardi à partir de 10 h, pas à minuit.</p>
+
+<h2>Passer de 250 à 2 000</h2>
+<p>Meta propose trois chemins. Une fois l'un d'eux terminé, Meta examine la qualité de vos messages.</p>
+<ol>
+<li><strong>Vérifier votre entreprise</strong> dans le Centre de sécurité de Meta Business Manager, avec les documents officiels de votre société. Le nom légal et l'adresse saisis doivent correspondre exactement à ces documents et, idéalement, à ce qui figure sur votre site.</li>
+<li><strong>Faire vérifier votre entreprise par votre prestataire</strong>, si un partenaire Meta a créé votre compte.</li>
+<li><strong>Envoyer 2 000 messages modèles</strong> livrés à des clients différents, en dehors des fenêtres de service client, sur 30 jours glissants, avec des modèles bien notés.</li>
+</ol>
+<p>Si Meta accepte, la limite passe à 2 000 tout de suite. Si Meta refuse ou demande plus d'informations, une alerte indique la marche à suivre, le plus souvent continuer à envoyer des modèles de bonne qualité ou vérifier votre identité.</p>
+
+<h2>Monter au-delà de 2 000</h2>
+<p>À partir de 2 000, Meta monte votre limite d'un palier à la fois, sans demande de votre part, quand deux conditions sont réunies :</p>
+<ul>
+<li>vos messages sont de bonne qualité sur tous vos numéros et tous vos modèles ;</li>
+<li>sur les 7 derniers jours, vous avez utilisé au moins la moitié de votre limite actuelle.</li>
+</ul>
+<p>Dans ce cas, le palier suivant arrive dans les 6 heures. Concrètement, mieux vaut envoyer régulièrement à une bonne part de votre limite qu'une énorme campagne par mois, et n'écrire qu'aux clients qui ont donné leur accord. Notre guide pour <a href="{{blog}}obtenir-consentement-clients-whatsapp/">obtenir le consentement de vos clients</a> montre comment le recueillir.</p>
+<p>Surveillez aussi la note de qualité de vos modèles. Les blocages, les signalements et les messages peu lus la font passer au jaune ou au rouge, un modèle mal noté peut être mis en pause, et un numéro dont la qualité reste basse peut être restreint. Les causes les plus fréquentes sont détaillées dans <a href="{{blog}}numero-whatsapp-business-bloque/">pourquoi un numéro WhatsApp Business est bloqué</a>.</p>
+
+<h2>La limite par client sur les messages marketing</h2>
+<p>Une deuxième limite, séparée, surprend beaucoup d'entreprises. WhatsApp peut retenir les messages marketing destinés à un client qui en reçoit déjà beaucoup, selon l'intérêt qu'il porte à ces messages. L'envoi échoue alors avec l'erreur 131049. Meta ne publie pas de chiffre fixe.</p>
+<ul>
+<li>Les messages utilitaires, comme les rappels de rendez-vous ou les suivis de commande, ne sont pas concernés.</li>
+<li>Les messages marketing envoyés pendant qu'une fenêtre de service client est ouverte ne comptent pas.</li>
+<li>Attendez au moins 24 heures avant de réessayer ce client : des renvois trop rapides peuvent bloquer sa livraison jusqu'à 24 heures.</li>
+</ul>
+
+<h2>La vitesse est un autre réglage</h2>
+<p>La limite d'envoi dit combien de clients vous pouvez toucher. Le débit dit à quelle vitesse. Par défaut, chaque numéro de l'API envoie jusqu'à 80 messages par seconde, largement assez pour une PME. Un numéro utilisé à la fois dans l'application WhatsApp Business et dans l'API est fixé à 20 messages par seconde.</p>
+
+<h2>Un exemple</h2>
+<p>Un magasin d'électroménager à Casablanca ouvre son compte API et démarre à 250. Il vérifie son entreprise la première semaine et passe à 2 000. Il envoie ensuite ses offres à environ 1 500 clients inscrits deux fois par semaine, en darija et en français, avec une ligne STOP dans chaque promo, et reçoit peu de blocages. Utiliser régulièrement une grande part de sa limite, avec une bonne qualité, c'est exactement ce que Meta regarde pour le faire passer à 10 000.</p>
+<p>Pour la méthode d'envoi complète, lisez notre guide pour <a href="{{blog}}envoyer-message-whatsapp-en-masse-maroc/">envoyer un message WhatsApp à tous ses clients au Maroc</a>.</p>
+
+<h2>Comment Manteo vous aide</h2>
+<p>Manteo envoie vos campagnes par l'API officielle de Meta avec des modèles validés : elles comptent normalement dans votre limite et vous aident à construire l'historique de qualité que Meta regarde. Les clients qui répondent STOP ne reçoivent plus vos promos. Yasmine, l'assistante IA, répond jour et nuit aux clients qui vous écrivent, et ces réponses se font dans la fenêtre de service client, donc hors limite. Pour essayer, <a href="{{signup}}">créez un compte Manteo</a> avec 14 jours d'essai gratuit, ou consultez les <a href="{{root}}#tarifs">tarifs</a>. Si vous êtes encore sur l'application gratuite, lisez <a href="{{blog}}whatsapp-business-ou-api-maroc/">WhatsApp Business ou API</a>.</p>
