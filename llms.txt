@@ -20,6 +20,7 @@ Key facts:
 
 ## Articles en français (Maroc)
 
+- [Gérer les STOP et les désinscriptions sur WhatsApp](https://manteo.io/blog/gerer-stop-desinscriptions-whatsapp/): Comment proposer la désinscription dans vos messages WhatsApp, traiter chaque STOP, tenir une liste d'exclusion et respecter la loi 09-08, avec des exemples de formulations pour une entreprise marocaine.
 - [Écrire une promo WhatsApp que les clients lisent (10 exemples marocains)](https://manteo.io/blog/promo-whatsapp-exemples-maroc/): Comment écrire une promotion WhatsApp courte, claire et validée par Meta : la structure qui marche, les erreurs qui font bloquer le numéro et dix exemples prêts à adapter pour des commerces marocains.
 - [Les extensions « WhatsApp bulk sender » sont-elles légales et sans risque ?](https://manteo.io/blog/extensions-whatsapp-bulk-sender-risques/): Ce que disent les conditions de WhatsApp, la loi 09-08 et la CNDP sur les extensions Chrome et logiciels d'envoi en masse, les risques réels pour votre numéro et vos données, et l'alternative officielle.
 - [Combien de messages WhatsApp peut-on envoyer par jour ? Les paliers de Meta expliqués](https://manteo.io/blog/combien-messages-whatsapp-par-jour/): Comment fonctionnent les limites d'envoi de l'API WhatsApp Business : les paliers de 250, 2 000, 10 000, 100 000 et illimité, ce qui compte, comment passer au palier suivant depuis le Maroc, et la limite par client sur les messages marketing.
@@ -34,6 +35,7 @@ Key facts:
 
 ## Articles in English (South Africa)
 
+- [How to import contacts from Excel or Google Sheets into WhatsApp](https://manteo.io/en/blog/import-contacts-excel-google-sheets-whatsapp/): Put South African numbers into +27 format, import a spreadsheet through Google Contacts so WhatsApp sees it, and the faster route for businesses: sending from the list without saving anyone.
 - [Are WhatsApp bulk sender extensions safe?](https://manteo.io/en/blog/whatsapp-bulk-sender-extensions-safe/): What WhatsApp's terms say about Chrome extensions and desktop tools that send bulk messages through WhatsApp Web, the real risks to your number and your customers' data, how POPIA applies, and the official alternative.
 - [Why was my WhatsApp Business number banned, and how to avoid it](https://manteo.io/en/blog/whatsapp-business-number-banned/): The real reasons WhatsApp bans or restricts business numbers, how Meta's enforcement steps work on the API, how to appeal, and the habits that keep a South African business's number safe.
 - [How to verify your business with Meta from South Africa](https://manteo.io/en/blog/verify-business-meta-south-africa/): How a South African company completes Meta business verification for WhatsApp: what to prepare, which documents to upload (including the CIPC CoR14.3), the steps in Security Centre, how long it takes, and why applications get rejected.
