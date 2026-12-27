@@ -1,0 +1,79 @@
+---json
+{
+  "slug": "garder-numero-whatsapp-api",
+  "title": "Peut-on garder son numéro WhatsApp actuel pour l'API ?",
+  "metaTitle": "Garder son numéro WhatsApp pour l'API : coexistence ou migration · Manteo",
+  "description": "Peut-on connecter son numéro WhatsApp actuel à l'API WhatsApp Business au Maroc ? La coexistence, la migration complète, ce qu'on perd dans chaque cas et quand prendre plutôt une nouvelle puce.",
+  "date": "2026-12-26",
+  "about": "Utiliser un numéro WhatsApp déjà actif avec l'API WhatsApp Business au Maroc : coexistence, migration et nouveau numéro",
+  "answer": "<p>Oui, dans la plupart des cas. Si votre numéro marocain est sur l'application WhatsApp Business, la coexistence de Meta permet de le connecter à l'API tout en continuant à l'utiliser sur le téléphone, à condition de passer par une plateforme qui la propose. Vous gardez vos contacts et jusqu'à six mois de conversations, mais les listes de diffusion passent en lecture seule et quelques fonctions disparaissent. Sans coexistence, ou si le numéro est sur le WhatsApp classique, il faut d'abord supprimer le compte WhatsApp du téléphone : le numéro passe alors entièrement sur l'API et l'historique est perdu sans sauvegarde. Beaucoup d'entreprises prennent simplement une nouvelle puce réservée à l'API.</p>",
+  "faq": [
+    {"q": "Mon numéro WhatsApp personnel peut-il passer sur l'API ?", "a": "Seulement en le retirant de WhatsApp. La coexistence ne concerne que l'application WhatsApp Business. Un numéro utilisé sur le WhatsApp classique doit d'abord être supprimé de l'application (Paramètres, Compte, Supprimer mon compte) avant d'être enregistré sur l'API, et vous ne pourrez plus l'utiliser comme WhatsApp personnel."},
+    {"q": "Est-ce que je perds mes conversations ?", "a": "Avec la coexistence, non : les contacts et les messages des six derniers mois peuvent être synchronisés vers la plateforme, hors discussions de groupe, et ils restent sur le téléphone. Avec une migration complète, oui : Meta indique que l'historique est perdu, d'où l'intérêt de faire une sauvegarde de l'application avant de supprimer le compte."},
+    {"q": "La coexistence est-elle disponible au Maroc ?", "a": "Oui. Les partenaires officiels de Meta qui publient la liste des pays exclus citent le Nigeria et l'Afrique du Sud, pas le Maroc. Votre plateforme doit toutefois proposer cette option, car elle se fait via son parcours d'inscription."},
+    {"q": "Les messages envoyés depuis le téléphone deviennent-ils payants ?", "a": "Non. Avec la coexistence, ce que vous envoyez depuis l'application WhatsApp Business reste gratuit. Seuls les modèles envoyés par l'API, comme vos campagnes et rappels, sont facturés au tarif de Meta."},
+    {"q": "Puis-je utiliser un numéro fixe ?", "a": "Oui, si la ligne peut recevoir l'appel de vérification. Meta demande un numéro qui vous appartient, avec indicatif pays, capable de recevoir un SMS ou un appel vocal. Les numéros courts ne sont pas acceptés."},
+    {"q": "Mon numéro a été banni. Puis-je le connecter à l'API ?", "a": "Pas tant qu'il est banni. Meta demande de faire d'abord appel de la décision et d'obtenir le déblocage. Notre article sur les numéros WhatsApp Business bloqués explique la démarche."}
+  ],
+  "related": ["whatsapp-business-ou-api-maroc", "envoyer-message-whatsapp-en-masse-maroc", "cout-api-whatsapp-business-maroc"]
+}
+---
+<p>C'est souvent la première question au moment de passer à l'API WhatsApp Business : vos clients connaissent votre numéro, il est sur vos cartes de visite, votre vitrine et votre page Instagram. Changer de numéro fait peur. Bonne nouvelle, ce n'est presque jamais obligatoire. Il existe trois façons de faire, chacune avec ses conséquences, selon la documentation de Meta telle qu'elle se présente aujourd'hui.</p>
+
+<h2>D'abord, sur quelle application est votre numéro ?</h2>
+<ul>
+<li><strong>Application WhatsApp Business</strong> (l'icône avec un B) : vous avez le choix entre la coexistence et la migration complète.</li>
+<li><strong>WhatsApp classique</strong>, celui de tout le monde : la coexistence n'est pas possible. Pour utiliser ce numéro sur l'API, il faut supprimer le compte WhatsApp du téléphone.</li>
+<li><strong>Déjà sur l'API</strong> avec un autre fournisseur : le numéro peut en général être transféré. Demandez la marche à suivre à vos deux fournisseurs avant de couper quoi que ce soit.</li>
+</ul>
+
+<h2>Option 1 : la coexistence, le numéro reste sur le téléphone</h2>
+<p>Depuis 2025, Meta permet de connecter un numéro de l'application WhatsApp Business à l'API sans le retirer du téléphone. Vos campagnes, rappels et réponses automatiques passent par l'API, et vous continuez à répondre depuis l'application quand vous le voulez. Les messages s'affichent des deux côtés.</p>
+<p>Ce qu'il faut :</p>
+<ul>
+<li>l'application WhatsApp Business en version 2.24.17 ou plus récente ;</li>
+<li>une plateforme partenaire de Meta qui propose la coexistence dans son parcours d'inscription ;</li>
+<li>un numéro qui n'est ni banni ni restreint. Certains fournisseurs demandent aussi que le compte soit actif depuis au moins 7 jours.</li>
+</ul>
+<p>Ce que vous gardez : vos contacts et jusqu'à six mois de conversations individuelles, qui peuvent être copiés vers la plateforme si vous l'acceptez. Les messages envoyés depuis l'application restent gratuits.</p>
+<p>Ce qui change :</p>
+<ul>
+<li>les listes de diffusion sont désactivées, et celles qui existent passent en lecture seule ;</li>
+<li>les messages éphémères, les messages à vue unique et le partage de position en direct sont coupés dans les discussions individuelles ;</li>
+<li>les groupes ne sont ni synchronisés ni gérés par l'API ;</li>
+<li>les appareils liés, comme WhatsApp Web, sont déconnectés et doivent être reliés à nouveau. WhatsApp pour Windows n'est pas pris en charge ;</li>
+<li>le numéro envoie au maximum 20 messages par seconde, contre 80 par défaut pour un numéro uniquement sur l'API ;</li>
+<li>il faut ouvrir l'application régulièrement : Meta indique qu'un téléphone principal inactif pendant environ 14 jours peut être déconnecté.</li>
+</ul>
+<p>Pour la plupart des commerces, ces limites sont faibles comparées au fait de garder un numéro que tous les clients connaissent.</p>
+
+<h2>Option 2 : la migration complète vers l'API</h2>
+<p>Si votre plateforme ne propose pas la coexistence, ou si vous préférez que tout passe par l'ordinateur, le numéro peut être déplacé entièrement sur l'API. Meta est clair : un numéro déjà utilisé sur WhatsApp ne peut pas être enregistré tant que le compte n'a pas été supprimé.</p>
+<ol>
+<li><strong>Sauvegardez vos discussions</strong> depuis l'application, car l'historique ne pourra pas être récupéré ensuite.</li>
+<li>Dans l'application, ouvrez Paramètres, puis Compte, puis Supprimer mon compte, et suivez les étapes. Pendant ce temps, les messages qui arrivent sont mis en attente.</li>
+<li>Attendez quelques minutes : Meta indique que le numéro peut mettre jusqu'à 3 minutes à se libérer.</li>
+<li>Ajoutez le numéro sur votre plateforme. Vous recevez un code par SMS ou par appel pour prouver qu'il vous appartient, puis vous choisissez un code PIN de vérification en deux étapes.</li>
+</ol>
+<p>Ensuite, le numéro ne fonctionne plus dans l'application sur le téléphone. Votre équipe répond depuis la boîte de réception de la plateforme, sur ordinateur ou mobile.</p>
+
+<h2>Option 3 : une nouvelle puce réservée à l'API</h2>
+<p>C'est la solution la plus simple, et souvent la plus propre. Une puce Maroc Telecom, Orange ou inwi suffit, tant qu'elle peut recevoir le SMS ou l'appel de vérification. Votre numéro actuel reste sur votre téléphone, sans aucun changement, et le nouveau sert aux campagnes, aux rappels et à l'assistante IA. Pour que les clients le reconnaissent, donnez-lui le nom de votre entreprise comme nom d'affichage et annoncez-le dans votre premier message.</p>
+<p>Un portefeuille Meta nouvellement créé peut enregistrer deux numéros, puis jusqu'à 20 une fois l'entreprise vérifiée. Vous pouvez donc commencer avec un numéro et en ajouter un autre plus tard.</p>
+
+<h2>Quelle option choisir ?</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Votre situation</th><th>Option conseillée</th></tr></thead>
+<tbody>
+<tr><td>Numéro connu de tous vos clients, sur l'application WhatsApp Business, et vous voulez continuer à répondre depuis le téléphone</td><td>Coexistence</td></tr>
+<tr><td>Numéro sur WhatsApp Business, toute l'équipe répondra depuis un ordinateur</td><td>Migration complète, après sauvegarde</td></tr>
+<tr><td>Numéro sur votre WhatsApp personnel</td><td>Nouvelle puce, pour garder votre WhatsApp perso</td></tr>
+<tr><td>Numéro banni ou restreint</td><td>Faire appel d'abord, ou nouvelle puce</td></tr>
+</tbody></table></div>
+
+<h2>Un exemple</h2>
+<p>Un institut de beauté à Rabat utilise depuis trois ans le même numéro sur l'application WhatsApp Business. Il est imprimé sur les cartes de fidélité et toutes les clientes l'ont enregistré. La gérante veut envoyer des rappels de rendez-vous et des offres à 1 200 clientes, tout en continuant à répondre elle-même depuis son téléphone. Elle choisit la coexistence : ses contacts restent, ses conversations récentes apparaissent sur la plateforme, et elle perd seulement sa liste de diffusion, que les campagnes remplacent. À l'inverse, un traiteur de Casablanca qui gérait tout depuis son WhatsApp personnel prend une nouvelle puce pour l'entreprise, et garde son numéro pour sa famille.</p>
+<p>Pour la suite, lisez notre guide pour <a href="{{blog}}envoyer-message-whatsapp-en-masse-maroc/">envoyer un message WhatsApp à tous ses clients au Maroc</a>, et notre article sur <a href="{{blog}}whatsapp-business-ou-api-maroc/">WhatsApp Business ou l'API</a>.</p>
+
+<h2>Comment Manteo vous aide</h2>
+<p>Manteo fonctionne avec un numéro dédié à votre entreprise : une simple puce suffit, et votre WhatsApp personnel ne change pas. C'est sur ce numéro personnel que Yasmine, l'assistante IA, vous prévient quand un client pose une question importante. Les campagnes passent par l'API officielle de Meta avec des modèles validés, et les clients qui répondent STOP sont retirés automatiquement. Si garder votre numéro actuel sur le téléphone compte plus que tout, vérifiez avant de choisir un outil qu'il propose bien la coexistence. Pour essayer, <a href="{{signup}}">créez un compte Manteo</a> avec 14 jours d'essai gratuit, ou consultez les <a href="{{root}}#tarifs">tarifs</a>.</p>
