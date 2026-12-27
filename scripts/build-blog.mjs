@@ -263,7 +263,7 @@ ${posts.map(p => `<item><title>${esc(p.title)}</title><link>${p.url}</link><guid
 function sitemap(all) {
   const today = new Date().toISOString().slice(0, 10);
   const pages = [
-    [''], ['en/'], ['blog/', all.fr[0]?.date || today], ['en/blog/', all.en[0]?.date || today],
+    [''], ['en/'], ['global/'], ['blog/', all.fr[0]?.date || today], ['en/blog/', all.en[0]?.date || today],
     ['confidentialite.html'], ['conditions.html'], ['suppression-donnees.html'],
     ['en/confidentialite.html'], ['en/conditions.html'], ['en/suppression-donnees.html'],
   ];
