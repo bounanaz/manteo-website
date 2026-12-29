@@ -1,0 +1,75 @@
+---json
+{
+  "slug": "whatsapp-messages-afrikaans-isizulu-languages",
+  "title": "Sending WhatsApp messages in Afrikaans, isiZulu and other South African languages in 2027",
+  "metaTitle": "WhatsApp Messages in Afrikaans, isiZulu and Other Languages (2027) · Manteo",
+  "description": "Which South African languages Meta accepts for WhatsApp message templates in 2027 (English, Afrikaans and isiZulu), what to do for isiXhosa, Sepedi, Setswana and the rest, and how to set up templates and replies in your customers' languages.",
+  "date": "2026-12-29",
+  "about": "Sending WhatsApp Business messages and templates in Afrikaans, isiZulu, isiXhosa and other South African languages in 2027",
+  "answer": "<p>In 2027, Meta accepts WhatsApp message templates in three of South Africa's languages: English (including English for South Africa, en_ZA), Afrikaans and isiZulu. isiXhosa, Sepedi, Setswana, Sesotho, Xitsonga, siSwati, Tshivenda and isiNdebele are not on Meta's list of template languages, so campaigns and reminders in those languages can't be submitted as their own template. You can still write to customers in any language once they've messaged you, because replies inside an open conversation aren't templates. The practical setup: an English template for everyone, Afrikaans and isiZulu versions for customers who prefer them, and replies in each customer's own language.</p>",
+  "faq": [
+    {"q": "Can I send a WhatsApp template in isiXhosa?", "a": "Not as an isiXhosa template, because isiXhosa isn't on Meta's list of template languages. Send the template in English, Afrikaans or isiZulu, and reply in isiXhosa once the customer writes back, since replies in an open conversation aren't templates."},
+    {"q": "Will Meta reject a template that mixes languages?", "a": "It can. Providers list a mismatch between the language you selected and the template's text as a common rejection reason. Keep one main language per template, with at most a brand name or a few familiar words from another language."},
+    {"q": "Do translated templates need separate approval?", "a": "Yes. Each language version is reviewed by Meta on its own, though they can share the same template name. Meta says a decision can take up to 24 hours."},
+    {"q": "Does a template in Afrikaans or isiZulu cost more?", "a": "No. Meta charges by message category and the customer's country code, not by language. A marketing message to a South African number costs the same in English, Afrikaans or isiZulu."},
+    {"q": "Should the opt-out line be translated too?", "a": "Write it in the same language as the message so every customer understands it. Many businesses also keep the word STOP in English, because it is short and easy for an automated system to recognise."},
+    {"q": "Can an AI assistant reply in my customers' languages?", "a": "Yes, as long as the assistant is set up to answer in the customer's language and someone checks the answers. Manteo's assistant, Sophia, replies in the language the customer writes in and listens to voice notes."}
+  ],
+  "related": ["whatsapp-message-template-meta-approval", "whatsapp-promos-examples-south-africa", "whatsapp-stop-unsubscribe-south-africa"]
+}
+---
+<p>South Africa has twelve official languages, and in the 2022 Census only 8.7% of people named English as the language they speak most at home. isiZulu came first at 24.4%, then isiXhosa at 16.3% and Afrikaans at about 10.6%. So a business that writes to every customer in English is often writing in their second or third language. WhatsApp makes it easy to switch languages in a chat, but the messages you send first, like specials and reminders, have rules of their own. Here's how it works in 2027, based on Meta's developer documentation.</p>
+
+<h2>Which South African languages Meta accepts for templates</h2>
+<p>Every campaign, reminder or first message you send through the WhatsApp Business API is a template, and every template is submitted under one language from Meta's list. For South Africa, that list includes:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Language</th><th>Template language</th></tr></thead>
+<tbody>
+<tr><td>English</td><td>Yes: English, English (UK), English (US) and English (ZAF)</td></tr>
+<tr><td>Afrikaans</td><td>Yes</td></tr>
+<tr><td>isiZulu</td><td>Yes</td></tr>
+<tr><td>isiXhosa, Sepedi, Setswana, Sesotho</td><td>Not on the list</td></tr>
+<tr><td>Xitsonga, siSwati, Tshivenda, isiNdebele</td><td>Not on the list</td></tr>
+</tbody></table></div>
+<p>Meta adds languages from time to time, so check the list again during 2027 before you plan templates in a new language.</p>
+
+<h2>Templates and replies follow different rules</h2>
+<p>The language list only applies to templates. Once a customer messages you, you can answer them in any language, in free text, while the conversation is open. That gives you a simple split:</p>
+<ul>
+<li><strong>Templates</strong> (specials, reminders, order updates): English, Afrikaans or isiZulu, each approved by Meta.</li>
+<li><strong>Replies</strong> (questions, bookings, complaints): whatever language the customer uses, including isiXhosa, Sepedi or Setswana.</li>
+</ul>
+
+<h2>How to set up templates in several languages</h2>
+<ol>
+<li>Add a language field to your customer list, filled in from how each customer writes to you or from what they choose when they opt in.</li>
+<li>Write the template in English first, with the same variables, buttons and opt-out line you'll use in every version.</li>
+<li>Have a fluent speaker write the Afrikaans and isiZulu versions. Translate the meaning, not word for word, and keep prices, dates and links in the same place.</li>
+<li>Submit each version under the same template name and the right language. Meta reviews each one separately, usually within 24 hours.</li>
+<li>Send each customer the version that matches their language field, and English to everyone else.</li>
+<li>Send every version to your own phone before a campaign, to check how names and amounts display.</li>
+</ol>
+<p>Keep one main language per template. Providers list "the language selected does not match the template content" as a common reason for rejection, so a template filed as English but written mostly in isiZulu may be turned down.</p>
+
+<h2>Three South African examples</h2>
+<ul>
+<li><strong>A dental practice in Durban</strong> sends appointment reminders in English and isiZulu. A patient who replies in isiZulu to reschedule gets an answer in isiZulu.</li>
+<li><strong>A farm stall near Paarl</strong> sends its weekend specials in Afrikaans to customers who chose Afrikaans, and in English to the rest.</li>
+<li><strong>A furniture store in East London</strong> has many isiXhosa-speaking customers. Its delivery updates go out as an English template, and when customers reply in isiXhosa, staff or the AI assistant answer in isiXhosa.</li>
+</ul>
+
+<h2>What it costs</h2>
+<p>Language doesn't change the price. Meta charges by message category and the customer's country: $0.0379 for a marketing message and $0.0095 for a utility message to a South African number, about R0.68 and R0.17 at R17.85 to the dollar on 29 December 2026. Meta has announced no change for South Africa on 1 January 2027. The only extra cost of several languages is the time spent writing and approving each version.</p>
+
+<h2>POPIA: the opt-out has to be understood</h2>
+<p>Under POPIA section 69, every direct marketing message must offer a way to opt out. A STOP line in a language the customer doesn't read doesn't help them, so write the opt-out in the same language as the message, and accept STOP in English as well, so your system catches it either way. For the full process, see <a href="{{blog}}whatsapp-stop-unsubscribe-south-africa/">how to handle STOP and unsubscribes on WhatsApp</a>.</p>
+
+<h2>What may change in 2027</h2>
+<ul>
+<li><strong>Languages:</strong> Meta updates its template language list without a set calendar, so more South African languages could be added.</li>
+<li><strong>Rates:</strong> Meta can only change rates on 1 January, 1 April, 1 July or 1 October, with at least a month's notice.</li>
+<li><strong>Marketing on the Cloud API:</strong> new accounts must send marketing messages through Meta's Marketing Messages API from 13 April 2027, and the Cloud API stops sending them for everyone on 13 October 2027. Your provider handles the switch, and templates in every language carry over.</li>
+</ul>
+
+<h2>How Manteo fits in</h2>
+<p>Manteo sends campaigns and automatic reminders through Meta's official API, with a template for each language you use, for one flat monthly price and a 14-day free trial. Sophia, the AI assistant, replies 24/7 in the language your customer writes in, listens to voice notes and books appointments. To try it, <a href="{{signup}}">create a Manteo account</a>, or see <a href="{{root}}#tarifs">pricing</a>. For help getting each version approved, read <a href="{{blog}}whatsapp-message-template-meta-approval/">how to create a WhatsApp message template Meta will approve</a>, and for wording ideas, see <a href="{{blog}}whatsapp-promos-examples-south-africa/">10 examples of WhatsApp promos South Africans actually read</a>.</p>
