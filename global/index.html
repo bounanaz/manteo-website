@@ -243,6 +243,7 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
 .login:hover{background:var(--grey)}
 .nav-r .btn{padding:11px 20px;white-space:nowrap}
 @media (max-width:960px){.nav-in{grid-template-columns:auto 1fr}.login{display:none}}
+.bill-sw{display:flex;justify-content:center;margin:-8px 0 26px}.bill-sw .seg{margin:0}.bill-sw em{font-style:normal;font-size:11px;font-weight:600;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--orange-soft);color:var(--orange)}.bill-eq{margin:14px 0 12px!important;font-weight:600;color:var(--orange)!important}
 </style>
 </head>
 <body>
@@ -346,18 +347,20 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
   <div class="wrap">
     <p class="eyebrow">Pricing</p>
     <h2>One price. Everything included.</h2>
-    <p class="sub">14 days free, then $29 a month. No commitment, stop whenever you want.</p>
+    <p class="sub" id="bill-sub" data-m="14 days free, then $29 a month. No commitment, stop whenever you want." data-y="14 days free, then $290 a year: 2 months free. No refund during the year.">14 days free, then $29 a month. No commitment, stop whenever you want.</p>
+    <div class="bill-sw"><div class="seg" id="bill"><button class="on" data-i="m">Monthly</button><button data-i="y">Annual <em>2 months free</em></button></div></div>
     <div class="plan">
       <div class="plan-l">
         <span class="tag">Manteo Pro</span>
-        <div class="price"><b>$29</b><span>USD<br><small>per month</small></span></div>
+        <div class="price"><b id="bill-p" data-m="$29" data-y="$290">$29</b><span>USD<br><small id="bill-per" data-m="per month" data-y="per year">per month</small></span></div>
+        <p class="note bill-eq" id="bill-eq" hidden>that is about $24 a month, 2 months free</p>
         <p class="note" style="margin-top:0">+ the messages you send, paid directly to Meta with your card. Replies to your customers are free.</p>
         <p class="note region-sw">In Morocco? <a href="/" onclick="localStorage.setItem('manteo_region','ma')">See prices in MAD</a></p>
-        <div class="perks"><span><b>14 days free</b>, cancel before the end to pay nothing</span><span><b>Free setup</b></span><span><b>No commitment</b></span></div>
+        <div class="perks"><span><b>14 days free</b>, cancel before the end to pay nothing</span><span><b>Free setup</b></span><span><b id="bill-c" data-m="No commitment" data-y="Paid once a year">No commitment</b></span></div>
         <a class="btn btn-dark" style="margin-top:24px" href="https://app.manteo.io/#/signup?region=intl&lang=en"><span>Get started</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="arr"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <ul class="plan-r">
-        <li>Sophia, your AI agent: 500 replies a month, in any language</li>
+        <li>Sophia, your AI agent: 1,000 replies a month, in any language</li>
         <li>Automatic reminders and confirmations</li>
         <li>Follow-ups for quotes and payments</li>
         <li>Offers sent to your customers, STOP handled for you</li>
@@ -482,5 +485,11 @@ async function loop(){const cta=hero.querySelector('.btn-dark'),ghost=hero.query
 loop();})();
 </script>
 <script>document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d&&!d.contains(e.target))d.open=false});</script>
+<script>
+document.querySelectorAll('#bill button').forEach(b=>b.addEventListener('click',()=>{const y=b.dataset.i==='y';
+  document.querySelectorAll('#bill button').forEach(x=>x.classList.toggle('on',x===b));
+  ['bill-p','bill-per','bill-sub','bill-c'].forEach(id=>{const e=document.getElementById(id);e.textContent=y?e.dataset.y:e.dataset.m;});
+  document.getElementById('bill-eq').hidden=!y;}));
+</script>
 </body>
 </html>

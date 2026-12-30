@@ -248,6 +248,7 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
 .login:hover{background:var(--grey)}
 .nav-r .btn{padding:11px 20px;white-space:nowrap}
 @media (max-width:960px){.nav-in{grid-template-columns:auto 1fr}.login{display:none}}
+.bill-sw{display:flex;justify-content:center;margin:-8px 0 26px}.bill-sw .seg{margin:0}.bill-sw em{font-style:normal;font-size:11px;font-weight:600;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--orange-soft);color:var(--orange)}.bill-eq{margin:14px 0 12px!important;font-weight:600;color:var(--orange)!important}
 </style>
 </head>
 <body>
@@ -351,18 +352,20 @@ footer{padding:56px 0 40px;font-size:14px;color:var(--muted)}
   <div class="wrap">
     <p class="eyebrow">Tarifs</p>
     <h2>Un seul prix. Tout compris.</h2>
-    <p class="sub">14 jours gratuits, puis 299 MAD par mois. Sans engagement, vous arrêtez quand vous voulez.</p>
+    <p class="sub" id="bill-sub" data-m="14 jours gratuits, puis 299 MAD par mois. Sans engagement, vous arrêtez quand vous voulez." data-y="14 jours gratuits, puis 2 990 MAD par an : 2 mois offerts. Sans remboursement en cours d'année.">14 jours gratuits, puis 299 MAD par mois. Sans engagement, vous arrêtez quand vous voulez.</p>
+    <div class="bill-sw"><div class="seg" id="bill"><button class="on" data-i="m">Mensuel</button><button data-i="y">Annuel <em>2 mois offerts</em></button></div></div>
     <div class="plan">
       <div class="plan-l">
         <span class="tag">Manteo Pro</span>
-        <div class="price"><b>299</b><span>MAD<br><small>par mois</small></span></div>
+        <div class="price"><b id="bill-p" data-m="299" data-y="2 990">299</b><span>MAD<br><small id="bill-per" data-m="par mois" data-y="par an">par mois</small></span></div>
+        <p class="note bill-eq" id="bill-eq" hidden>soit 249 MAD par mois, 2 mois offerts</p>
         <p class="note" style="margin-top:0">+ vos messages envoyés, payés directement à Meta avec votre carte. Les réponses à vos clients sont gratuites.</p>
         <p class="note region-sw">Hors du Maroc ? <a href="/global/" onclick="localStorage.setItem('manteo_region','global')">Voir les prix en USD</a></p>
-        <div class="perks"><span><b>14 jours gratuits</b>, annulez avant la fin pour ne rien payer</span><span><b>Mise en place offerte</b> <s>990 MAD</s></span><span><b>Sans engagement</b></span></div>
+        <div class="perks"><span><b>14 jours gratuits</b>, annulez avant la fin pour ne rien payer</span><span><b>Mise en place offerte</b> <s>990 MAD</s></span><span><b id="bill-c" data-m="Sans engagement" data-y="Payé une fois par an">Sans engagement</b></span></div>
         <a class="btn btn-dark" style="margin-top:24px" href="https://app.manteo.io/#/signup?lang=fr"><span>Commencer</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="arr"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <ul class="plan-r">
-        <li>Sophia, votre agent IA : 500 réponses par mois, en français et en darija</li>
+        <li>Sophia, votre agent IA : 1 000 réponses par mois, en français et en darija</li>
         <li>Rappels et confirmations automatiques</li>
         <li>Relances de devis et de paiements</li>
         <li>Offres envoyées à vos clients, STOP géré pour vous</li>
@@ -509,5 +512,11 @@ async function loop(){const cta=hero.querySelector('.btn-dark'),ghost=hero.query
 loop();})();
 </script>
 <script>document.addEventListener("click",e=>{const d=document.querySelector(".lang");if(d&&!d.contains(e.target))d.open=false});</script>
+<script>
+document.querySelectorAll('#bill button').forEach(b=>b.addEventListener('click',()=>{const y=b.dataset.i==='y';
+  document.querySelectorAll('#bill button').forEach(x=>x.classList.toggle('on',x===b));
+  ['bill-p','bill-per','bill-sub','bill-c'].forEach(id=>{const e=document.getElementById(id);e.textContent=y?e.dataset.y:e.dataset.m;});
+  document.getElementById('bill-eq').hidden=!y;}));
+</script>
 </body>
 </html>
