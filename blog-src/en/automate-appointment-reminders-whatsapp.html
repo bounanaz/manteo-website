@@ -1,0 +1,67 @@
+---json
+{
+  "slug": "automate-appointment-reminders-whatsapp",
+  "title": "How to automate appointment reminders on WhatsApp in 2027: a guide for South African businesses",
+  "metaTitle": "Automate WhatsApp Appointment Reminders in 2027 (South Africa) · Manteo",
+  "description": "How to send automatic WhatsApp appointment reminders in South Africa in 2027: a Meta-approved utility template, Confirm and Reschedule buttons, when to send, what it costs (about R0.17 a reminder), and what POPIA expects, with a Durban physio practice as the example.",
+  "date": "2026-12-30",
+  "about": "Automating WhatsApp appointment reminders for South African businesses in 2027 with the WhatsApp Business API",
+  "answer": "<p>To automate appointment reminders on WhatsApp in 2027, you need the WhatsApp Business API, usually through a platform, because the free WhatsApp Business app can't schedule a personalised message for each customer. You get a reminder template approved by Meta in the utility category, with no promotion in it, using the customer's name, date and time and buttons such as \"Confirm\" and \"Reschedule\". The platform then sends it on its own, for example the day before, to everyone with a booking. Each reminder to a South African number costs $0.0095 in Meta fees, about R0.17, and replies land in an inbox where you can see who confirmed.</p>",
+  "faq": [
+    {"q": "Can the free WhatsApp Business app send automatic reminders?", "a": "No. The app has greeting messages, away messages and quick replies, but it can't send each customer a message about their own booking at a time you set. For reminders that go out by themselves you need the WhatsApp Business API, usually through a platform."},
+    {"q": "Is an appointment reminder a marketing message?", "a": "Not if it only informs. Meta treats a message as utility when it relates to the customer's own booking or account and promotes nothing. Add a special to the reminder and Meta can classify it as marketing, which costs $0.0379 instead of $0.0095 to a South African number."},
+    {"q": "How much do 400 reminders a month cost?", "a": "400 reminders to South African numbers cost 400 times $0.0095, which is $3.80 in Meta fees, about R68 at the late December 2026 exchange rate. Your platform's subscription comes on top."},
+    {"q": "Do I need opt-in under POPIA to send reminders?", "a": "Reminders about a booking the customer made aren't direct marketing, so section 69's consent rules for marketing don't apply to them. POPIA still covers the personal information you use, so tell customers when they book that reminders come by WhatsApp, and stop if they ask."},
+    {"q": "What happens when a customer taps Confirm?", "a": "Their tap arrives as a normal message and opens a 24-hour conversation. Your platform can mark the booking as confirmed. A free-form reply from you, such as a thank you, counts toward the first 1,000 free replies a month per number."},
+    {"q": "Will Meta's 2027 changes affect reminders?", "a": "The big 2027 change is for marketing messages, which move off the Cloud API by 13 October 2027. Reminders are utility messages and aren't part of it. Prices can change on 1 April, 1 July or 1 October, but nothing is announced for South Africa."}
+  ],
+  "related": ["whatsapp-message-template-meta-approval", "whatsapp-pricing-changes-october-2026", "popia-whatsapp-marketing-south-africa"]
+}
+---
+<p>A physio practice in Durban, a hair salon in Cape Town and a tutoring centre in Pretoria often share the same routine: the afternoon before, someone goes through the diary and messages each client one by one. It takes time, it depends on someone remembering, and people still don't show up. Here is how to make those reminders go out on their own on WhatsApp in 2027, based on Meta's documentation as it stands today, what it costs and the rules to keep to.</p>
+
+<h2>Why the WhatsApp Business app isn't enough</h2>
+<p>The free app gives you a greeting message, an away message and quick replies. It can't send each client, at a time you choose, a message with the date and time of their own appointment, so someone still has to type them. Automation runs through Meta's WhatsApp Business API, which in practice you use through a platform that handles the connection, the templates and the sending.</p>
+
+<h2>Steps to automate your reminders</h2>
+<ol>
+<li><strong>Connect a number to the API.</strong> A number for the business, linked to your Meta Business account. If you want to keep using the app on the same number, ask your provider first: some partners don't yet support coexistence for South African (+27) numbers.</li>
+<li><strong>Create the reminder template.</strong> A short text with variables: first name, date, time, and the practitioner or address if useful. Pick the utility category.</li>
+<li><strong>Add buttons.</strong> Quick replies such as "Confirm" and "Reschedule". Meta caps each button label at 25 characters.</li>
+<li><strong>Get it approved.</strong> Meta usually decides within 24 hours. A reminder with no promotion in it goes through as utility without trouble.</li>
+<li><strong>Bring in your bookings.</strong> From a spreadsheet or your booking system, with each number in international format, for example +27 82...</li>
+<li><strong>Choose when it goes out.</strong> The day before around midday, or a few hours before for same-day bookings. Avoid late-night sends.</li>
+<li><strong>Follow the replies.</strong> Confirmations, reschedule requests and questions come into the inbox. Call the people who didn't answer, or let an AI assistant reply to them.</li>
+</ol>
+<p>For wording and approval, our guide on <a href="{{blog}}whatsapp-message-template-meta-approval/">templates Meta will approve</a> has examples you can copy. To prepare the list, see how to <a href="{{blog}}import-contacts-excel-google-sheets-whatsapp/">import contacts from Excel or Google Sheets</a>.</p>
+
+<h2>A reminder template that stays utility</h2>
+<p>Here is an example, with the variables in curly brackets:</p>
+<p>"Hi {{first_name}}, this is a reminder of your appointment at Berea Physio on {{date}} at {{time}}. Please tap below to confirm."<br>Buttons: "Confirm", "Reschedule".</p>
+<p>Meta treats a template as utility when it relates to the customer's own request or account and doesn't promote anything. Since April 2025, a template that mixes information and an offer is approved straight away as marketing, and Meta keeps checking templates that were already approved. A line like "Ask about our massage special this month" is enough to turn the reminder into marketing, which costs four times as much to a South African number. Keep specials for separate campaigns.</p>
+
+<h2>What reminders cost in 2027</h2>
+<p>Meta charges $0.0095 for each utility template sent to a South African number, about R0.17 at R17.89 to the dollar, the rate on 30 December 2026. Since 1 October 2026 that price applies even inside an open conversation, so every reminder is charged. What stays free is every message your customers send you and your first 1,000 free-form replies each month, per number. The full picture is in our article on <a href="{{blog}}whatsapp-pricing-changes-october-2026/">the October 2026 pricing changes</a>.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Reminders a month</th><th>Meta fees</th><th>About in rand</th></tr></thead>
+<tbody>
+<tr><td>200</td><td>$1.90</td><td>R34</td></tr>
+<tr><td>400</td><td>$3.80</td><td>R68</td></tr>
+<tr><td>1,500</td><td>$14.25</td><td>R255</td></tr>
+</tbody></table></div>
+
+<h2>A South African example</h2>
+<p>Take a physio practice in Durban with 400 appointments a month. Each evening the platform reads the next day's bookings and sends the reminder at noon. Patients tap "Confirm" or "Reschedule". In the morning, the receptionist sees who hasn't replied and calls only them, instead of phoning everyone. The 400 reminders cost about R68 in Meta fees a month, and the thank-you replies after each confirmation fall within the 1,000 free replies.</p>
+
+<h2>What POPIA expects</h2>
+<p>A reminder about a booking the customer made isn't direct marketing, as long as it promotes nothing, so the consent rules in section 69 don't apply to it. POPIA still governs the personal information you use: tell customers when they book that reminders come by WhatsApp, use their number only for that purpose and any marketing they agreed to, and stop if they ask. For a medical or wellness practice, health information is special personal information under POPIA, so the reminder should carry the date, time and place, never the reason for the visit or a test result. For the rules on specials and follow-ups, read our guide to <a href="{{blog}}popia-whatsapp-marketing-south-africa/">POPIA and WhatsApp marketing</a>.</p>
+
+<h2>What may change during 2027</h2>
+<ul>
+<li><strong>Prices:</strong> Meta only changes rates on 1 January, 1 April, 1 July or 1 October, with at least a month's notice. Nothing is announced for South Africa on 1 January 2027.</li>
+<li><strong>Marketing messages:</strong> they move from the Cloud API to Meta's Marketing Messages API, from 13 April 2027 for new accounts and 13 October 2027 for everyone. Reminders are utility messages and aren't affected.</li>
+<li><strong>Template categories:</strong> Meta keeps reviewing them. A reminder that stays purely informational keeps its category.</li>
+</ul>
+
+<h2>How Manteo fits in</h2>
+<p>Manteo sends your reminders the day before through Meta's official API, with a button so clients confirm in one tap, and takes care of getting the template approved. You import clients from Excel, and Sophia, the AI assistant, answers questions and reschedule requests 24/7 in the language your client writes in, listens to voice notes and books new appointments. It's one flat monthly price with a 14-day free trial, and Meta's fees are paid to Meta directly. To try it, <a href="{{signup}}">create a Manteo account</a>, or see <a href="{{root}}#tarifs">pricing</a>. To send campaigns as well, read <a href="{{blog}}send-bulk-whatsapp-messages-south-africa/">how to send bulk WhatsApp messages without getting your number banned</a>.</p>
