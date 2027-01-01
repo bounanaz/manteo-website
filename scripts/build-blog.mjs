@@ -25,7 +25,7 @@ const L = {
     ctaDemo: 'Demander une démo sur WhatsApp', demoText: 'Bonjour, je souhaite une démo de Manteo',
     footer: "La plateforme WhatsApp Business pour les entreprises marocaines. Un produit de MFP Solutions.",
     legal: [['Confidentialité', 'confidentialite.html'], ['Conditions', 'conditions.html']],
-    rights: '© 2026 MFP SOLUTIONS SARL AU', tm: 'WhatsApp est une marque de Meta Platforms, Inc.',
+    rights: '© 2027 MFP SOLUTIONS SARL AU', tm: 'WhatsApp est une marque de Meta Platforms, Inc.',
     all: 'Tous les articles', dateFmt: 'fr-FR', switchLabel: 'English', switchTo: 'en/blog/',
   },
   en: {
@@ -42,7 +42,7 @@ const L = {
     ctaDemo: 'Ask for a demo on WhatsApp', demoText: "Hi, I'd like a demo of Manteo",
     footer: 'The WhatsApp Business platform by MFP Solutions.',
     legal: [['Privacy', 'en/confidentialite.html'], ['Terms', 'en/conditions.html']],
-    rights: '© 2026 MFP SOLUTIONS SARL AU', tm: 'WhatsApp is a trademark of Meta Platforms, Inc.',
+    rights: '© 2027 MFP SOLUTIONS SARL AU', tm: 'WhatsApp is a trademark of Meta Platforms, Inc.',
     all: 'All articles', dateFmt: 'en-ZA', switchLabel: 'Français', switchTo: 'blog/',
   },
 };
