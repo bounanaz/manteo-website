@@ -29,7 +29,7 @@ const L = {
     all: 'Tous les articles', dateFmt: 'fr-FR', switchLabel: 'English', switchTo: 'en/blog/',
   },
   en: {
-    htmlLang: 'en-ZA', ogLocale: 'en_ZA', base: 'en/blog/', home: 'en/', homeLabel: 'Home',
+    htmlLang: 'en-ZA', ogLocale: 'en_ZA', base: 'en/blog/', home: 'za/', homeLabel: 'Home', signup: 'https://app.manteo.io/#/signup?region=intl&lang=en',
     blogName: 'Manteo Blog', blogTitle: 'Manteo Blog · WhatsApp for business in South Africa',
     blogDesc: "Practical guides for South African businesses on WhatsApp campaigns, automations, AI replies and POPIA, using Meta's official WhatsApp API.",
     blogH1: 'WhatsApp for business in South Africa',
@@ -166,7 +166,7 @@ function nav(lang, depth, here = '') {
   const t = L[lang], r = rel(depth), home = r + t.home;
   return `<header class="bar"><div class="bar-in">
   <a class="logo" href="${home}">${LOGO}Manteo</a>
-  <nav>${t.nav.map(([l, h]) => `<a class="opt" href="${home}${h}">${l}</a>`).join('')}<a href="${r}${t.base}"${here === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a class="go" href="${SIGNUP}">${t.start}</a></nav>
+  <nav>${t.nav.map(([l, h]) => `<a class="opt" href="${home}${h}">${l}</a>`).join('')}<a href="${r}${t.base}"${here === 'blog' ? ' aria-current="page"' : ''}>Blog</a><a class="go" href="${t.signup || SIGNUP}">${t.start}</a></nav>
 </div></header>`;
 }
 
@@ -205,7 +205,7 @@ function articlePage(p, posts) {
   // A link to a post that isn't published yet keeps its words but loses the link until that post goes live.
   const live = new Set(posts.map(x => x.slug));
   const unlinkFuture = html => html.replace(/<a href="\{\{blog\}\}([a-z0-9-]+)\/"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, text) => live.has(slug) ? m : text);
-  const body = unlinkFuture(p.body).replaceAll('{{root}}', r).replaceAll('{{signup}}', SIGNUP).replaceAll('{{blog}}', r + t.base);
+  const body = unlinkFuture(p.body).replaceAll('{{root}}#', r + t.home + '#').replaceAll('{{root}}', r).replaceAll('{{signup}}', t.signup || SIGNUP).replaceAll('{{blog}}', r + t.base);
   const when = p.updated && p.updated !== p.date ? `${t.updated} ${fmtDate(p.updated, p.lang)}` : fmtDate(p.date, p.lang);
   return `${head({ lang: p.lang, title: p.metaTitle, desc: p.description, url: p.url, depth, type: 'article', extra })}
 <body>
@@ -219,7 +219,7 @@ ${nav(p.lang, depth, 'blog')}
   <div class="body">
 ${body}
   </div>
-  <section class="cta"><h2>${t.ctaTitle}</h2><p>${t.ctaText}</p><div class="row"><a class="primary" href="${SIGNUP}">${t.ctaStart}</a><a class="text" href="${WA}?text=${encodeURIComponent(t.demoText)}">${t.ctaDemo}</a></div></section>
+  <section class="cta"><h2>${t.ctaTitle}</h2><p>${t.ctaText}</p><div class="row"><a class="primary" href="${t.signup || SIGNUP}">${t.ctaStart}</a><a class="text" href="${WA}?text=${encodeURIComponent(t.demoText)}">${t.ctaDemo}</a></div></section>
   ${p.faq?.length ? `<section class="faq"><h2>${t.faq}</h2>${p.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${f.a}</p></details>`).join('')}</section>` : ''}
 </article>
 ${related.length ? `<section class="related"><h2>${t.related}</h2><div class="list">${related.map(x => entry(x, r + t.base, 'h3')).join('')}</div></section>` : ''}
@@ -263,7 +263,7 @@ ${posts.map(p => `<item><title>${esc(p.title)}</title><link>${p.url}</link><guid
 function sitemap(all) {
   const today = new Date().toISOString().slice(0, 10);
   const pages = [
-    [''], ['en/'], ['global/'], ['blog/', all.fr[0]?.date || today], ['en/blog/', all.en[0]?.date || today],
+    [''], ['en/'], ['global/'], ['za/'], ['blog/', all.fr[0]?.date || today], ['en/blog/', all.en[0]?.date || today],
     ['confidentialite.html'], ['conditions.html'], ['suppression-donnees.html'],
     ['en/confidentialite.html'], ['en/conditions.html'], ['en/suppression-donnees.html'],
   ];
